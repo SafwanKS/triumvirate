@@ -56,10 +56,10 @@ export default function Home() {
 
   const categories = [
     { id: 'all', label: 'All Beverages' },
-    { id: 'drinking-water', label: 'Packaged Drinking Water' },
-    { id: 'added-mineral-water', label: 'Added Mineral Water' },
-    { id: 'soda', label: 'Carbonated Club Soda (Fizz)' },
-    { id: '20l-water-jars', label: '20L Bulk Water Jars' },
+    // { id: 'drinking-water', label: 'Packaged Drinking Water' },
+    // { id: 'added-mineral-water', label: 'Added Mineral Water' },
+    // { id: 'soda', label: 'Carbonated Club Soda (Fizz)' },
+    // { id: '20l-water-jars', label: '20L Bulk Water Jars' },
     { id: 'upcoming', label: 'Upcoming Innovations' }
   ];
 

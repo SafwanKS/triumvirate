@@ -1,12 +1,12 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
-import { 
-  Sparkles, 
-  ShieldCheck, 
-  ArrowRight, 
-  CheckCircle2, 
-  Layers, 
-  Factory, 
+import {
+  Sparkles,
+  ShieldCheck,
+  ArrowRight,
+  CheckCircle2,
+  Layers,
+  Factory,
   HelpCircle,
   PhoneCall
 } from 'lucide-react';
@@ -20,22 +20,22 @@ export default function StartYourBrand() {
   return (
     <div id="start-your-brand-page">
       {/* 1. HERO */}
-      <Hero 
+      <Hero
         eyebrow="Interactive Project Discovery"
         title="Start Your Water Brand Application."
         subtitle="Complete our 4-step project scoping wizard to outline your target territory, preferred bottle formats, capital readiness, and launch timeline."
         breadcrumbs={[
           { label: 'Start Your Brand' }
         ]}
-        badgeText="Turnkey Incubation Program"
-        image="https://images.unsplash.com/photo-1548839140-29a749e1bc4e?auto=format&fit=crop&w=900&q=80"
+        // badgeText="Turnkey Incubation Program"
+        // image="https://images.unsplash.com/photo-1548839140-29a749e1bc4e?auto=format&fit=crop&w=900&q=80"
         imageAlt="Start Your Water Brand Project Configuration"
       />
 
       {/* 2. INTERACTIVE WIZARD SECTION */}
       <section className="section" id="brand-wizard-section">
         <div className="container">
-          <SectionHeading 
+          <SectionHeading
             eyebrow="Scoping Wizard"
             title="Configure Your Packaged Water Venture"
             description="Take 2 minutes to provide key parameters for your brand. Our senior incubation team will review your inputs and prepare a customized feasibility summary."
@@ -59,10 +59,10 @@ export default function StartYourBrand() {
                   <PhoneCall size={16} className="btn-icon" />
                   <span>Call {COMPANY_INFO.phone}</span>
                 </a>
-                <a 
+                <a
                   href={`https://wa.me/${COMPANY_INFO.whatsapp}?text=Hello%20Triumvirate%20Marketing%20LLP,%20I%20would%20like%20to%20discuss%20starting%20my%20own%20packaged%20drinking%20water%20brand.`}
-                  target="_blank" 
-                  rel="noopener noreferrer" 
+                  target="_blank"
+                  rel="noopener noreferrer"
                   className="btn btn-outline"
                 >
                   <span>Chat on WhatsApp</span>

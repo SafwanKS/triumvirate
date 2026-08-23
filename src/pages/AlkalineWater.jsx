@@ -17,6 +17,8 @@ import Hero from '../components/Hero';
 import SectionHeading from '../components/SectionHeading';
 import CTASection from '../components/CTASection';
 
+import AlkalineWaterImage from '../../assets/alkalin-water-can.png'
+
 export default function AlkalineWater() {
   return (
     <div id="alkaline-water-page">
@@ -29,10 +31,11 @@ export default function AlkalineWater() {
           { label: 'Products', path: '/products' },
           { label: 'Alkaline Water (pH 8.5+)' }
         ]}
-        badgeText="Upcoming Launch"
+        // badgeText="Upcoming Launch"
         primaryAction={{ label: 'Express Commercial Interest', path: '/contact', variant: 'gold' }}
         secondaryAction={{ label: 'View Full Beverage Range', path: '/products' }}
-        image="https://images.unsplash.com/photo-1550572017-edd951aa8f72?auto=format&fit=crop&w=900&q=80"
+        image={AlkalineWaterImage}
+        contain={true}
         imageAlt="Triumvirate Alkaline Water 330ml Sleek Can"
       />
 

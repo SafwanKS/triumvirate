@@ -11,6 +11,7 @@ export default function Hero({
   breadcrumbs = [],
   image,
   imageAlt,
+  contain,
   dark = true,
   badgeText,
   compact = false,
@@ -63,8 +64,8 @@ export default function Hero({
             {(primaryAction || secondaryAction) && (
               <div className="hero-actions">
                 {primaryAction && (
-                  <Link 
-                    to={primaryAction.path} 
+                  <Link
+                    to={primaryAction.path}
                     className={`btn ${primaryAction.variant === 'gold' ? 'btn-gold' : 'btn-primary'}`}
                   >
                     <span>{primaryAction.label}</span>
@@ -72,8 +73,8 @@ export default function Hero({
                   </Link>
                 )}
                 {secondaryAction && (
-                  <Link 
-                    to={secondaryAction.path} 
+                  <Link
+                    to={secondaryAction.path}
                     className={`btn ${dark ? 'btn-outline-white' : 'btn-outline'}`}
                   >
                     <span>{secondaryAction.label}</span>
@@ -85,10 +86,10 @@ export default function Hero({
 
           {image && (
             <div className="hero-visual-frame">
-              <img 
-                src={image} 
-                alt={imageAlt || title} 
-                className="hero-visual-img"
+              <img
+                src={image}
+                alt={imageAlt || title}
+                className={`hero-visual-img ${contain ? 'contain' : ''}`}
                 loading="eager"
               />
             </div>

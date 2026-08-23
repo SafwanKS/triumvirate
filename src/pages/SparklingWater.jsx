@@ -17,6 +17,8 @@ import Hero from '../components/Hero';
 import SectionHeading from '../components/SectionHeading';
 import CTASection from '../components/CTASection';
 
+import SparklingWaterImage from '../../assets/sparkling-water-can.png'
+
 export default function SparklingWater() {
   return (
     <div id="sparkling-water-page">
@@ -29,10 +31,12 @@ export default function SparklingWater() {
           { label: 'Products', path: '/products' },
           { label: 'Sparkling Water (330ml Can)' }
         ]}
-        badgeText="Upcoming Launch"
+        // badgeText="Upcoming Launch"
         primaryAction={{ label: 'Express Commercial Interest', path: '/contact', variant: 'gold' }}
         secondaryAction={{ label: 'View Full Beverage Range', path: '/products' }}
-        image="https://images.unsplash.com/photo-1559839914-17aae19cec71?auto=format&fit=crop&w=900&q=80"
+        // image="https://images.unsplash.com/photo-1559839914-17aae19cec71?auto=format&fit=crop&w=900&q=80"
+        image={SparklingWaterImage}
+        contain={true}
         imageAlt="Triumvirate Sparkling Water 330ml Sleek Can"
       />
 

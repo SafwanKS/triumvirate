@@ -1,10 +1,10 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
-import { 
-  Sparkles, 
-  ShieldCheck, 
-  ArrowRight, 
-  CheckCircle2, 
+import {
+  Sparkles,
+  ShieldCheck,
+  ArrowRight,
+  CheckCircle2,
   Droplets,
   Layers
 } from 'lucide-react';
@@ -12,11 +12,13 @@ import Hero from '../components/Hero';
 import SectionHeading from '../components/SectionHeading';
 import CTASection from '../components/CTASection';
 
+import MineralWater from '../../assets/bottle-image.png'
+
 export default function AddedMineralWater() {
   return (
     <div id="added-mineral-water-page">
       {/* 1. HERO */}
-      <Hero 
+      <Hero
         eyebrow="Enhanced Hydration"
         title="Added Mineral Water"
         subtitle="Precisely enriched with vital essential minerals for a crisp, smooth mouthfeel and balanced everyday revitalization."
@@ -24,10 +26,11 @@ export default function AddedMineralWater() {
           { label: 'Products', path: '/products' },
           { label: 'Added Mineral Water' }
         ]}
-        badgeText="Active Commercial Portfolio"
+        // badgeText="Active Commercial Portfolio"
         primaryAction={{ label: 'Launch Added Mineral Line', path: '/start-your-brand', variant: 'gold' }}
         secondaryAction={{ label: 'Dealership Enquiry', path: '/dealership' }}
-        image="https://images.unsplash.com/photo-1523362628745-0c100150b504?auto=format&fit=crop&w=900&q=80"
+        image={MineralWater}
+        contain={true}
         imageAlt="Added Mineral Water Bottle"
       />
 
@@ -77,7 +80,7 @@ export default function AddedMineralWater() {
       {/* 3. SPECIFICATIONS */}
       <section className="section section-alt" id="specifications">
         <div className="container container-narrow">
-          <SectionHeading 
+          <SectionHeading
             eyebrow="Technical Data"
             title="Added Mineral Water Specifications"
             center={true}
@@ -107,7 +110,7 @@ export default function AddedMineralWater() {
       </section>
 
       {/* 4. FINAL CTA */}
-      <CTASection 
+      <CTASection
         title="Launch Your Added Mineral Water Line"
         subtitle="Differentiate your brand with custom mineral formulations and luxury packaging aesthetics."
         primaryBtnText="Start Your Brand Application"

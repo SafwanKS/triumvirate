@@ -1,14 +1,14 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
-import { 
-  Layers, 
-  Sparkles, 
-  ArrowRight, 
-  CheckCircle2, 
-  Factory, 
-  ShieldCheck, 
-  Truck, 
-  BarChart3, 
+import {
+  Layers,
+  Sparkles,
+  ArrowRight,
+  CheckCircle2,
+  Factory,
+  ShieldCheck,
+  Truck,
+  BarChart3,
   Palette,
   FileCheck2,
   Box,
@@ -21,6 +21,8 @@ import Hero from '../components/Hero';
 import SectionHeading from '../components/SectionHeading';
 import CTASection from '../components/CTASection';
 import { TURNKEY_SERVICES } from '../data/companyData';
+
+import PackingWater from '../../assets/water-bottle-packaging.jpg'
 
 export default function Solutions() {
   const fullSolutionsList = [
@@ -119,21 +121,22 @@ export default function Solutions() {
   return (
     <div id="solutions-page">
       {/* 1. HERO */}
-      <Hero 
+      <Hero
         eyebrow="Turnkey Incubation Capabilities"
         title="Everything You Need to Build, Launch, and Scale a Water Brand."
         subtitle="From raw business idea and brand naming to certified bottling coordination, packaging engineering, regulatory alignment, and dealer distribution—Triumvirate delivers the complete ecosystem under one roof."
         breadcrumbs={[{ label: 'Solutions' }]}
         primaryAction={{ label: 'Start Your Brand Launch', path: '/start-your-brand', variant: 'gold' }}
         secondaryAction={{ label: 'Talk With Us', path: '/contact' }}
-        image="https://images.unsplash.com/photo-1548839140-29a749e1bc4e?auto=format&fit=crop&w=900&q=80"
+        // image="https://images.unsplash.com/photo-1548839140-29a749e1bc4e?auto=format&fit=crop&w=900&q=80"
+        image={PackingWater}
         imageAlt="Packaged Drinking Water Solutions"
       />
 
       {/* 2. SOLUTIONS OVERVIEW EDITORIAL */}
       <section className="section" id="solutions-overview">
         <div className="container">
-          <SectionHeading 
+          <SectionHeading
             eyebrow="The 15 Turnkey Pillars"
             title="A Systematic 15-Point Incubation Framework"
             description="We eliminate trial-and-error by executing every single technical, creative, and commercial step with institutional precision."
@@ -174,7 +177,7 @@ export default function Solutions() {
       {/* 3. DEDICATED TRACKS PREVIEW */}
       <section className="section section-alt" id="sub-solutions">
         <div className="container">
-          <SectionHeading 
+          <SectionHeading
             eyebrow="Deep-Dive Solution Tracks"
             title="Explore Specific Focus Areas"
             description="Learn how our specialized departments coordinate each critical phase of your brand's development."
@@ -224,7 +227,7 @@ export default function Solutions() {
       </section>
 
       {/* 4. FINAL CTA */}
-      <CTASection 
+      <CTASection
         title="Start Formulating Your Brand Solutions"
         subtitle="Schedule a consultation with our brand architects to review feasibility and timeline in your target region."
         primaryBtnText="Initiate Project Discussion"

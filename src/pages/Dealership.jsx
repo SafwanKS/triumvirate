@@ -1,13 +1,13 @@
 import React, { useState } from 'react';
 import { Link } from 'react-router-dom';
-import { 
-  Store, 
-  MapPin, 
-  DollarSign, 
-  Truck, 
-  CheckCircle2, 
-  ArrowRight, 
-  ShieldCheck, 
+import {
+  Store,
+  MapPin,
+  DollarSign,
+  Truck,
+  CheckCircle2,
+  ArrowRight,
+  ShieldCheck,
   FileText,
   Building2,
   Users2
@@ -17,11 +17,13 @@ import SectionHeading from '../components/SectionHeading';
 import ContactForm from '../components/ContactForm';
 import CTASection from '../components/CTASection';
 
+import DealershipImg from '../../assets/dealership.jpg'
+
 export default function Dealership() {
   return (
     <div id="dealership-page">
       {/* 1. HERO */}
-      <Hero 
+      <Hero
         eyebrow="Retail Channel Partnership"
         title="Become an Authorized Territory Dealer."
         subtitle="Secure exclusive distribution rights for high-turnover packaged drinking water, club soda, and mineral beverages in your designated territory or town."
@@ -30,14 +32,15 @@ export default function Dealership() {
         ]}
         primaryAction={{ label: 'Apply For Dealership', path: '#dealer-form', variant: 'gold' }}
         secondaryAction={{ label: 'Review Products', path: '/products' }}
-        image="https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?auto=format&fit=crop&w=900&q=80"
+        // image="https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?auto=format&fit=crop&w=900&q=80"
+        image={DealershipImg}
         imageAlt="Dealership and FMCG Route Distribution"
       />
 
       {/* 2. DEALERSHIP BENEFITS */}
       <section className="section" id="dealer-benefits">
         <div className="container">
-          <SectionHeading 
+          <SectionHeading
             eyebrow="Commercial Advantages"
             title="Why Partner as a Triumvirate Authorized Dealer?"
             description="We equip our territory dealers with competitive margins, protected territory allocations, and ongoing promotional support."
@@ -112,7 +115,7 @@ export default function Dealership() {
       </section>
 
       {/* 4. FINAL CTA */}
-      <CTASection 
+      <CTASection
         title="Have Questions About Dealership Allocation?"
         subtitle="Speak directly with our regional distribution manager to check territory availability in your town."
         primaryBtnText="Contact Corporate Office"

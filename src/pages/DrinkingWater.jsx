@@ -1,12 +1,12 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
-import { 
-  Droplet, 
-  ShieldCheck, 
-  Sparkles, 
-  ArrowRight, 
-  CheckCircle2, 
-  Layers, 
+import {
+  Droplet,
+  ShieldCheck,
+  Sparkles,
+  ArrowRight,
+  CheckCircle2,
+  Layers,
   PackageCheck,
   Factory
 } from 'lucide-react';
@@ -14,6 +14,8 @@ import Hero from '../components/Hero';
 import SectionHeading from '../components/SectionHeading';
 import FAQAccordion from '../components/FAQAccordion';
 import CTASection from '../components/CTASection';
+
+import WaterPackage from '../../assets/packaged-water.jpeg'
 
 export default function DrinkingWater() {
   const drinkingWaterFaqs = [
@@ -34,7 +36,7 @@ export default function DrinkingWater() {
   return (
     <div id="drinking-water-page">
       {/* 1. HERO */}
-      <Hero 
+      <Hero
         eyebrow="Core Commercial Range"
         title="Packaged Drinking Water"
         subtitle="Multi-stage purified hydration engineered for pristine taste, microbiological safety, and exceptional retail shelf presence."
@@ -42,10 +44,10 @@ export default function DrinkingWater() {
           { label: 'Products', path: '/products' },
           { label: 'Packaged Drinking Water' }
         ]}
-        badgeText="Active Commercial Portfolio"
+        // badgeText="Active Commercial Portfolio"
         primaryAction={{ label: 'Launch Your Water Brand', path: '/start-your-brand', variant: 'gold' }}
         secondaryAction={{ label: 'Dealership Enquiry', path: '/dealership' }}
-        image="https://images.unsplash.com/photo-1548839140-29a749e1bc4e?auto=format&fit=crop&w=900&q=80"
+        image={WaterPackage}
         imageAlt="Packaged Drinking Water Bottle Collection"
       />
 
@@ -95,7 +97,7 @@ export default function DrinkingWater() {
       {/* 3. TECHNICAL SPECIFICATIONS TABLE */}
       <section className="section section-alt" id="specifications">
         <div className="container container-narrow">
-          <SectionHeading 
+          <SectionHeading
             eyebrow="Technical Data"
             title="Product Specifications & Available Formats"
             center={true}
@@ -135,7 +137,7 @@ export default function DrinkingWater() {
       {/* 4. PRODUCT FAQ */}
       <section className="section" id="product-faq">
         <div className="container container-narrow">
-          <SectionHeading 
+          <SectionHeading
             eyebrow="Questions"
             title="Packaged Drinking Water FAQ"
             center={true}
@@ -145,7 +147,7 @@ export default function DrinkingWater() {
       </section>
 
       {/* 5. FINAL CTA */}
-      <CTASection 
+      <CTASection
         title="Ready to Bottle Your Packaged Drinking Water Brand?"
         subtitle="Let's coordinate packaging moulds, pilot test runs, and territory distribution for your venture."
         primaryBtnText="Start Your Brand Application"

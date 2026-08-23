@@ -75,7 +75,7 @@ export default function Header() {
       <header className={`site-header ${scrolled ? 'scrolled' : ''}`} id="main-header">
         <div className="container header-inner">
           {/* Logo / Brand Name */}
-          <Link to="/" className="brand-logo" id="header-brand-logo">
+          <Link to="/#" className="brand-logo" id="header-brand-logo">
             <div className="brand-emblem">
               <img src={logoImg} alt="Triumvirate logo" className="brand-logo-img" />
             </div>

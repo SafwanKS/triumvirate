@@ -19,6 +19,8 @@ import SectionHeading from '../components/SectionHeading';
 import ContactForm from '../components/ContactForm';
 import { COMPANY_INFO } from '../data/companyData';
 
+import ContactImg from '../../assets/contact-us.avif'
+
 export default function Contact() {
   return (
     <div id="contact-page">
@@ -30,10 +32,11 @@ export default function Contact() {
         breadcrumbs={[
           { label: 'Contact Us' }
         ]}
-        badgeText={`LLPIN: ${COMPANY_INFO.llpin}`}
+        // badgeText={`LLPIN: ${COMPANY_INFO.llpin}`}
         primaryAction={{ label: 'WhatsApp Us Directly', path: `https://wa.me/${COMPANY_INFO.whatsapp}?text=Hello%20Triumvirate%20Marketing%20LLP,%20I%20would%20like%20to%20inquire%20about%20your%20services.`, variant: 'gold' }}
         secondaryAction={{ label: 'Start Your Brand Wizard', path: '/start-your-brand' }}
-        image="https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=900&q=80"
+        // image="https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=900&q=80"
+        image={ContactImg}
         imageAlt="Triumvirate Marketing LLP Corporate Office"
       />
 

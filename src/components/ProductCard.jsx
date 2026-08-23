@@ -12,7 +12,7 @@ export default function ProductCard({ product }) {
           {isUpcoming ? (
             <span className="badge badge-upcoming">Upcoming Product</span>
           ) : (
-            <span className="badge badge-forest">Active Portfolio</span>
+            <></>
           )}
         </div>
         <img
@@ -48,9 +48,9 @@ export default function ProductCard({ product }) {
             <span>Explore Product</span>
             <ArrowRight size={16} />
           </Link>
-          <span style={{ fontSize: '0.75rem', fontWeight: 600, color: 'var(--c-forest)' }}>
+          {/* <span style={{ fontSize: '0.75rem', fontWeight: 600, color: 'var(--c-forest)' }}>
             {isUpcoming ? "In Formulation" : "Turnkey Production"}
-          </span>
+          </span> */}
         </div>
       </div>
     </div>

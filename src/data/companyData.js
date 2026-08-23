@@ -1,5 +1,10 @@
 // Corporate data, product portfolio, service ecosystem, and legal information for TRIUMVIRATE MARKETING LLP
 
+import PackagedWater from '../../assets/packaged-water.jpeg'
+import MineralWater from '../../assets/bottle-image.png'
+import SparklingWater from '../../assets/sparkling-water-can.png'
+import AlkalineWater from '../../assets/alkalin-water-can.png'
+
 export const COMPANY_INFO = {
   name: "TRIUMVIRATE MARKETING LLP",
   shortName: "Triumvirate",
@@ -47,7 +52,7 @@ export const NAVIGATION_LINKS = [
       { label: "Packaged Drinking Water", path: "/products/drinking-water", desc: "Multi-stage purified premium hydration" },
       { label: "Added Mineral Water", path: "/products/added-mineral-water", desc: "Enriched essential mineral balance" },
       { label: "Carbonated Soda", path: "/products/soda", desc: "Crisp sparkling club soda for everyday refreshment" },
-      { label: "20L Bulk Water Jars", path: "/products/20l-water-jars", desc: "Commercial & residential bulk refill solutions" },
+      // { label: "20L Bulk Water Jars", path: "/products/20l-water-jars", desc: "Commercial & residential bulk refill solutions" },
       { label: "Sparkling Water", path: "/products/sparkling-water", desc: "Upcoming premium effervescent dining beverage" },
       { label: "Alkaline Water", path: "/products/alkaline-water", desc: "Upcoming balanced pH enhanced hydration" }
     ]
@@ -88,7 +93,7 @@ export const PRODUCTS_CATALOG = [
       "Strict batch testing and quality compliance monitoring"
     ],
     path: "/products/drinking-water",
-    image: "https://images.unsplash.com/photo-1548839140-29a749e1bc4e?auto=format&fit=crop&w=900&q=80"
+    image: PackagedWater
   },
   {
     id: "added-mineral-water",
@@ -108,7 +113,7 @@ export const PRODUCTS_CATALOG = [
       "Customizable mineral profile tailoring for institutional clients"
     ],
     path: "/products/added-mineral-water",
-    image: "https://images.unsplash.com/photo-1523362628745-0c100150b504?auto=format&fit=crop&w=900&q=80"
+    image: MineralWater
   },
   {
     id: "soda",
@@ -130,26 +135,26 @@ export const PRODUCTS_CATALOG = [
     path: "/products/soda",
     image: "https://images.unsplash.com/photo-1622483767028-3f66f32aef97?auto=format&fit=crop&w=900&q=80"
   },
-  {
-    id: "20l-water-jars",
-    name: "20L Bulk Water Jars",
-    category: "Bulk Institutional & Home",
-    status: "available",
-    statusLabel: "Available Portfolio",
-    headline: "Reliable bulk hydration infrastructure for corporate offices, institutions, and households.",
-    formats: ["20 Litre Food-Grade Polycarbonate / Heavy PET Jars"],
-    positioning: "Recurring revenue model built on daily route delivery, bottle deposits, and recurring consumption cycles.",
-    description: "The 20-litre water jar vertical represents steady, predictable demand with local route delivery dynamics. Packaged in sanitized, heavy-duty food-grade containers with tamper-proof single-use tear caps.",
-    keyPoints: [
-      "Rigid food-grade BPA-safe container construction",
-      "Automatic multi-stage inner/outer jar sanitization cycle",
-      "Tamper-evident hygiene seal with dust caps",
-      "Route delivery and dealership business model compatibility",
-      "High customer retention and consistent monthly cash flow"
-    ],
-    path: "/products/20l-water-jars",
-    image: "https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?auto=format&fit=crop&w=900&q=80"
-  },
+  // {
+  //   id: "20l-water-jars",
+  //   name: "20L Bulk Water Jars",
+  //   category: "Bulk Institutional & Home",
+  //   status: "available",
+  //   statusLabel: "Available Portfolio",
+  //   headline: "Reliable bulk hydration infrastructure for corporate offices, institutions, and households.",
+  //   formats: ["20 Litre Food-Grade Polycarbonate / Heavy PET Jars"],
+  //   positioning: "Recurring revenue model built on daily route delivery, bottle deposits, and recurring consumption cycles.",
+  //   description: "The 20-litre water jar vertical represents steady, predictable demand with local route delivery dynamics. Packaged in sanitized, heavy-duty food-grade containers with tamper-proof single-use tear caps.",
+  //   keyPoints: [
+  //     "Rigid food-grade BPA-safe container construction",
+  //     "Automatic multi-stage inner/outer jar sanitization cycle",
+  //     "Tamper-evident hygiene seal with dust caps",
+  //     "Route delivery and dealership business model compatibility",
+  //     "High customer retention and consistent monthly cash flow"
+  //   ],
+  //   path: "/products/20l-water-jars",
+  //   image: "https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?auto=format&fit=crop&w=900&q=80"
+  // },
   {
     id: "sparkling-water",
     name: "Triumvirate Sparkling Water",
@@ -168,7 +173,7 @@ export const PRODUCTS_CATALOG = [
       "Perfect dining companion and sophisticated non-alcoholic refresher"
     ],
     path: "/products/sparkling-water",
-    image: "https://images.unsplash.com/photo-1559839914-17aae19cec71?auto=format&fit=crop&w=900&q=80"
+    image: SparklingWater
   },
   {
     id: "alkaline-water",
@@ -188,7 +193,7 @@ export const PRODUCTS_CATALOG = [
       "Smooth, clean mouthfeel with zero lingering aftertaste"
     ],
     path: "/products/alkaline-water",
-    image: "https://images.unsplash.com/photo-1550572017-edd951aa8f72?auto=format&fit=crop&w=900&q=80"
+    image: AlkalineWater
   }
 ];
 

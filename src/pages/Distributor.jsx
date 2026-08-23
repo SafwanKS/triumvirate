@@ -1,13 +1,13 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
-import { 
-  Truck, 
-  MapPin, 
-  DollarSign, 
-  Building2, 
-  CheckCircle2, 
-  ArrowRight, 
-  ShieldCheck, 
+import {
+  Truck,
+  MapPin,
+  DollarSign,
+  Building2,
+  CheckCircle2,
+  ArrowRight,
+  ShieldCheck,
   Boxes
 } from 'lucide-react';
 import Hero from '../components/Hero';
@@ -15,11 +15,14 @@ import SectionHeading from '../components/SectionHeading';
 import ContactForm from '../components/ContactForm';
 import CTASection from '../components/CTASection';
 
+import Distribution from '../../assets/water-distribution.jpg'
+
+
 export default function Distributor() {
   return (
     <div id="distributor-page">
       {/* 1. HERO */}
-      <Hero 
+      <Hero
         eyebrow="Wholesale & Hub Logistics"
         title="Regional Distributor & Super-Stockist Program."
         subtitle="Scale your wholesale distribution enterprise with full truckload (FTL) beverage supplies, tiered volume incentives, and dedicated supply-chain coordination."
@@ -28,14 +31,15 @@ export default function Distributor() {
         ]}
         primaryAction={{ label: 'Apply For Distributor Rights', path: '#distributor-form', variant: 'gold' }}
         secondaryAction={{ label: 'Explore Products', path: '/products' }}
-        image="https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?auto=format&fit=crop&w=900&q=80"
+        // image="https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?auto=format&fit=crop&w=900&q=80"
+        image={Distribution}
         imageAlt="Regional Beverage Distributor Logistics"
       />
 
       {/* 2. DISTRIBUTOR RESPONSIBILITIES */}
       <section className="section" id="distributor-role">
         <div className="container">
-          <SectionHeading 
+          <SectionHeading
             eyebrow="Operational Scope"
             title="The Regional Distributor Advantage"
             description="Super-stockists and multi-district distributors serve as our primary logistical backbone."
@@ -103,7 +107,7 @@ export default function Distributor() {
       </section>
 
       {/* 4. FINAL CTA */}
-      <CTASection 
+      <CTASection
         title="Discuss Multi-District Distribution Rights"
         subtitle="Connect directly with our commercial director to review volume tiers and freight routing."
         primaryBtnText="Contact Corporate Office"

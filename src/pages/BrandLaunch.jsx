@@ -1,16 +1,16 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
-import { 
-  CheckCircle2, 
-  ArrowRight, 
-  Sparkles, 
-  Layers, 
-  Factory, 
-  ShieldCheck, 
-  Truck, 
-  DollarSign, 
-  TrendingUp, 
-  Users2, 
+import {
+  CheckCircle2,
+  ArrowRight,
+  Sparkles,
+  Layers,
+  Factory,
+  ShieldCheck,
+  Truck,
+  DollarSign,
+  TrendingUp,
+  Users2,
   Compass,
   PackageCheck
 } from 'lucide-react';
@@ -24,7 +24,7 @@ export default function BrandLaunch() {
   return (
     <div id="brand-launch-page">
       {/* 1. HERO */}
-      <Hero 
+      <Hero
         eyebrow="Turnkey Brand Launch Program"
         title="Start Your Own Packaged Drinking Water Brand."
         subtitle="Turn your business ambition into a market-ready, shelf-dominant packaged drinking water venture without the burden of building and managing a multi-crore factory from day one."
@@ -34,7 +34,7 @@ export default function BrandLaunch() {
         ]}
         primaryAction={{ label: 'Apply For Brand Launch', path: '/start-your-brand', variant: 'gold' }}
         secondaryAction={{ label: 'Talk To An Incubation Specialist', path: '/contact' }}
-        image="https://images.unsplash.com/photo-1548839140-29a749e1bc4e?auto=format&fit=crop&w=900&q=80"
+        // image="https://images.unsplash.com/photo-1548839140-29a749e1bc4e?auto=format&fit=crop&w=900&q=80"
         imageAlt="Packaged Drinking Water Brand Launch"
       />
 
@@ -92,7 +92,7 @@ export default function BrandLaunch() {
       {/* 3. WHO THIS IS FOR */}
       <section className="section section-alt" id="who-this-is-for">
         <div className="container">
-          <SectionHeading 
+          <SectionHeading
             eyebrow="Target Audience"
             title="Who Is the Turnkey Brand Launch Program For?"
             description="Our incubation model is engineered specifically for five core profiles of entrepreneurs and commercial operators."
@@ -153,7 +153,7 @@ export default function BrandLaunch() {
       {/* 4. DIVISION OF RESPONSIBILITIES: WHAT WE HANDLE VS YOU */}
       <section className="section" id="responsibilities">
         <div className="container">
-          <SectionHeading 
+          <SectionHeading
             eyebrow="Clear Division of Roles"
             title="What Triumvirate Handles vs. What the Entrepreneur Provides"
             description="A transparent partnership model built on complementary strengths."
@@ -218,7 +218,7 @@ export default function BrandLaunch() {
       {/* 5. PROCESS TIMELINE */}
       <section className="section section-dark" id="launch-timeline">
         <div className="container">
-          <SectionHeading 
+          <SectionHeading
             eyebrow="The Full 7-Stage Journey"
             title="From Idea to Retail Shelf: The Roadmap"
             description="Our structured 8 to 12-week timeline to commercial market launch."
@@ -237,7 +237,7 @@ export default function BrandLaunch() {
       </section>
 
       {/* 6. FINAL CTA */}
-      <CTASection 
+      <CTASection
         title="Discuss Your Packaged Drinking Water Brand Vision"
         subtitle="Schedule a consultation with our senior project director to evaluate timing, capital readiness, and territory viability."
         primaryBtnText="Start Your Brand Application"

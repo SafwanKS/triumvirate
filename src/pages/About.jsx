@@ -1,16 +1,16 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
-import { 
-  ShieldCheck, 
-  Target, 
-  Eye, 
-  Award, 
-  Layers, 
-  Sparkles, 
-  ArrowRight, 
-  CheckCircle2, 
-  Droplet, 
-  Compass, 
+import {
+  ShieldCheck,
+  Target,
+  Eye,
+  Award,
+  Layers,
+  Sparkles,
+  ArrowRight,
+  CheckCircle2,
+  Droplet,
+  Compass,
   TrendingUp,
   Building2,
   Users2
@@ -20,16 +20,18 @@ import SectionHeading from '../components/SectionHeading';
 import CTASection from '../components/CTASection';
 import { COMPANY_INFO } from '../data/companyData';
 
+import PackingWater from '../../assets/water-bottle-packaging.jpg'
+
 export default function About() {
   return (
     <div id="about-page">
       {/* 1. HERO */}
-      <Hero 
+      <Hero
         eyebrow="Corporate Profile & Vision"
         title="Building Resilient Businesses Around Enduring Consumer Brands."
         subtitle="TRIUMVIRATE MARKETING LLP is a specialized business incubation and brand-development enterprise established to empower entrepreneurs to launch, bottle, and scale market-leading packaged water brands."
         breadcrumbs={[{ label: 'About Us' }]}
-        badgeText={`LLPIN: ${COMPANY_INFO.llpin}`}
+        // badgeText={`LLPIN: ${COMPANY_INFO.llpin}`}
         primaryAction={{ label: 'Start Your Brand', path: '/start-your-brand', variant: 'gold' }}
         secondaryAction={{ label: 'Explore Solutions', path: '/solutions' }}
         image="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=900&q=80"
@@ -83,7 +85,7 @@ export default function About() {
       {/* 3. BUSINESS PHILOSOPHY & VALUES */}
       <section className="section section-alt" id="philosophy-values">
         <div className="container">
-          <SectionHeading 
+          <SectionHeading
             eyebrow="Guiding Principles"
             title="Our Business Philosophy"
             description="Our organizational culture and commercial partnerships are anchored on three fundamental pillars."
@@ -121,7 +123,7 @@ export default function About() {
       {/* 4. WHAT MAKES OUR MODEL DIFFERENT? */}
       <section className="section section-dark" id="model-comparison">
         <div className="container">
-          <SectionHeading 
+          <SectionHeading
             eyebrow="Strategic Distinction"
             title="What Makes the Triumvirate Model Different?"
             description="How our integrated business-launch framework contrasts with fragmented traditional approaches."
@@ -161,8 +163,8 @@ export default function About() {
         <div className="container">
           <div className="grid-asymmetric-right">
             <div className="hero-visual-frame">
-              <img 
-                src="https://images.unsplash.com/photo-1548839140-29a749e1bc4e?auto=format&fit=crop&w=900&q=80" 
+              <img
+                src={PackingWater}
                 alt="Water Processing and Bottle Production"
                 className="hero-visual-img"
                 style={{ height: '400px' }}
@@ -193,7 +195,7 @@ export default function About() {
       {/* 6. SUSTAINABILITY & RESPONSIBLE GROWTH */}
       <section className="section section-alt" id="sustainability">
         <div className="container">
-          <SectionHeading 
+          <SectionHeading
             eyebrow="Environmental Responsibility"
             title="Sustainable Packaging & Resource Stewardship"
             description="How Triumvirate balances commercial beverage distribution with environmental mindfulness."
@@ -226,7 +228,7 @@ export default function About() {
       </section>
 
       {/* 7. FINAL CTA */}
-      <CTASection 
+      <CTASection
         title="Collaborate With Triumvirate Marketing LLP"
         subtitle="Whether you are an aspiring brand owner, an FMCG distributor, or an institutional buyer, our team is ready to assist."
         primaryBtnText="Start Your Brand"

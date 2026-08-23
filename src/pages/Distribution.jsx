@@ -1,15 +1,15 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
-import { 
-  Truck, 
-  MapPin, 
-  Layers, 
-  Sparkles, 
-  ArrowRight, 
-  CheckCircle2, 
-  Store, 
-  Building2, 
-  Hotel, 
+import {
+  Truck,
+  MapPin,
+  Layers,
+  Sparkles,
+  ArrowRight,
+  CheckCircle2,
+  Store,
+  Building2,
+  Hotel,
   Users2,
   TrendingUp,
   ShieldCheck
@@ -18,11 +18,13 @@ import Hero from '../components/Hero';
 import SectionHeading from '../components/SectionHeading';
 import CTASection from '../components/CTASection';
 
+import WaterDistribution from '../../assets/water-distribution.jpg';
+
 export default function Distribution() {
   return (
     <div id="distribution-page">
       {/* 1. HERO */}
-      <Hero 
+      <Hero
         eyebrow="Supply Chain & Territory Logistics"
         title="Distribution Architecture and Route-to-Market Networks."
         subtitle="Structuring resilient dealer territories, primary-to-secondary distribution corridors, and local delivery routes to keep shelves consistently stocked."
@@ -31,14 +33,15 @@ export default function Distribution() {
         ]}
         primaryAction={{ label: 'Apply For Dealership', path: '/dealership', variant: 'gold' }}
         secondaryAction={{ label: 'Join Distributor Network', path: '/distributor' }}
-        image="https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?auto=format&fit=crop&w=900&q=80"
+        // image="https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?auto=format&fit=crop&w=900&q=80"
+        image={WaterDistribution}
         imageAlt="Distribution Supply Chain and Route Logistics"
       />
 
       {/* 2. DISTRIBUTION ECOSYSTEM DIAGRAM */}
       <section className="section" id="distribution-nodes">
         <div className="container">
-          <SectionHeading 
+          <SectionHeading
             eyebrow="Channel Hierarchy"
             title="The 3-Tier Distribution Architecture"
             description="How products flow seamlessly from bottling lines to regional hubs, territory stockists, and retail outlets."
@@ -91,7 +94,7 @@ export default function Distribution() {
       {/* 3. FOUR CORE RETAIL CHANNELS */}
       <section className="section section-alt" id="retail-channels">
         <div className="container">
-          <SectionHeading 
+          <SectionHeading
             eyebrow="Target Verticals"
             title="Strategic Market Channels"
             description="Diversified channel coverage ensures steady revenue across retail, hospitality, and bulk delivery."
@@ -134,7 +137,7 @@ export default function Distribution() {
       </section>
 
       {/* 4. FINAL CTA */}
-      <CTASection 
+      <CTASection
         title="Partner in Distribution With Triumvirate"
         subtitle="Explore territory dealership opportunities or integrate your delivery routes into our network."
         primaryBtnText="Apply for Dealership"

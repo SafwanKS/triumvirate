@@ -23,6 +23,8 @@ import SectionHeading from '../components/SectionHeading';
 import CTASection from '../components/CTASection';
 import { PROJECT_INVESTMENT_DATA, COMPANY_INFO } from '../data/companyData';
 
+import InvestmentImg from '../../assets/investment.avif'
+
 export default function BusinessOpportunity() {
   const [shiftCount, setShiftCount] = useState(1);
 
@@ -42,10 +44,11 @@ export default function BusinessOpportunity() {
         breadcrumbs={[
           { label: 'Business Opportunity' }
         ]}
-        badgeText={`Total Investment: ${PROJECT_INVESTMENT_DATA.totalInvestment} • 100% Buy Back Guarantee`}
+        // badgeText={`Total Investment: ${PROJECT_INVESTMENT_DATA.totalInvestment} • 100% Buy Back Guarantee`}
         primaryAction={{ label: 'Request Full Project DPR', path: '/contact', variant: 'gold' }}
         secondaryAction={{ label: 'Explore Dealership Network', path: '/dealership' }}
-        image="https://images.unsplash.com/photo-1548839140-29a749e1bc4e?auto=format&fit=crop&w=900&q=80"
+        // image="https://images.unsplash.com/photo-1548839140-29a749e1bc4e?auto=format&fit=crop&w=900&q=80"
+        image={InvestmentImg}
         imageAlt="Triumvirate Added Mineral Water Commercial Bottling Facility"
       />
 
