@@ -392,7 +392,7 @@ export default function Home() {
                       <span className="eyebrow" style={{ color: '#0284C7' }}>Ionized Alkaline Water</span>
                       <h3 className="innovation-title">Triumvirate Alkaline Water (pH 8.5+)</h3>
                     </div>
-                    <span className="can-pill-tag blue" style={{ fontSize: '0.78rem' }}>pH 8.5+ Ionized</span>
+                    <span className="can-pill-tag blue" style={{ fontSize: '0.78rem' }}>Coming Soon</span>
                   </div>
 
                   <p className="innovation-lead-text">

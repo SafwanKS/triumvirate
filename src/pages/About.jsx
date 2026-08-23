@@ -21,6 +21,7 @@ import CTASection from '../components/CTASection';
 import { COMPANY_INFO } from '../data/companyData';
 
 import PackingWater from '../../assets/water-bottle-packaging.jpg'
+import Building from '../../assets/brand-building.jfif'
 
 export default function About() {
   return (
@@ -34,7 +35,7 @@ export default function About() {
         // badgeText={`LLPIN: ${COMPANY_INFO.llpin}`}
         primaryAction={{ label: 'Start Your Brand', path: '/start-your-brand', variant: 'gold' }}
         secondaryAction={{ label: 'Explore Solutions', path: '/solutions' }}
-        image="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=900&q=80"
+        image={Building}
         imageAlt="Natural Spring Water and Corporate Vision"
       />
 

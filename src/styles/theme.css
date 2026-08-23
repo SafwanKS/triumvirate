@@ -761,7 +761,7 @@ p.lead {
 }
 
 .header-actions {
-  display: flex;
+  display: none;
   align-items: center;
   gap: 12px;
 }
@@ -1279,7 +1279,7 @@ p.lead {
 /* Responsive adjustments for Nature Hero */
 @media (max-width: 1180px) {
   .nature-hero-grid {
-    grid-template-columns: 1fr 1fr;
+    /* grid-template-columns: 1fr 1fr; */
     gap: 28px;
   }
 
@@ -1300,15 +1300,15 @@ p.lead {
 
 @media (max-width: 820px) {
   .nature-hero {
-    min-height: auto;
+    min-height: auto !important;
     padding-top: calc(var(--space-2xl) + 20px);
     padding-bottom: var(--space-3xl);
   }
 
   .nature-hero-grid {
-    grid-template-columns: 1fr;
-    gap: 24px;
+    flex-direction: column-reverse;
   }
+
 
   .nature-hero-center {
     grid-column: span 1;
@@ -1507,9 +1507,9 @@ p.lead {
 
 .grid-asymmetric-left {
   display: grid;
-  grid-template-columns: 1.2fr 0.8fr;
+  grid-template-columns: 1.2fr 1.5fr;
   gap: var(--space-3xl);
-  align-items: center;
+  /* align-items: center; */
 }
 
 .grid-asymmetric-right {
@@ -2542,6 +2542,10 @@ textarea.form-control {
   .nav-menu,
   .top-bar-contact {
     display: none;
+  }
+
+  .header-actions {
+    display: flex;
   }
 
   .mobile-toggle {

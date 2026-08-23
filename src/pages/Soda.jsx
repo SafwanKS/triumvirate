@@ -1,10 +1,10 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
-import { 
-  Sparkles, 
-  ShieldCheck, 
-  ArrowRight, 
-  CheckCircle2, 
+import {
+  Sparkles,
+  ShieldCheck,
+  ArrowRight,
+  CheckCircle2,
   Zap,
   Store
 } from 'lucide-react';
@@ -12,11 +12,14 @@ import Hero from '../components/Hero';
 import SectionHeading from '../components/SectionHeading';
 import CTASection from '../components/CTASection';
 
+import SodaWaterImage from '../../assets/soda-bottle.png'
+
+
 export default function Soda() {
   return (
     <div id="soda-page">
       {/* 1. HERO */}
-      <Hero 
+      <Hero
         eyebrow="Carbonated Refreshment"
         title="Carbonated Club Soda"
         subtitle="Extra-crisp, high-fizz carbonated club soda formulated for superior effervescence retention—ideal for premium mixers and intense thirst relief."
@@ -24,10 +27,11 @@ export default function Soda() {
           { label: 'Products', path: '/products' },
           { label: 'Carbonated Soda' }
         ]}
-        badgeText="Active Commercial Portfolio"
+        // badgeText="Active Commercial Portfolio"
         primaryAction={{ label: 'Launch Soda Brand Line', path: '/start-your-brand', variant: 'gold' }}
         secondaryAction={{ label: 'Dealership Enquiry', path: '/dealership' }}
-        image="https://images.unsplash.com/photo-1622483767028-3f66f32aef97?auto=format&fit=crop&w=900&q=80"
+        image={SodaWaterImage}
+        contain={true}
         imageAlt="Carbonated Club Soda Bottle with High Effervescence"
       />
 
@@ -77,7 +81,7 @@ export default function Soda() {
       {/* 3. SPECIFICATIONS */}
       <section className="section section-alt" id="specifications">
         <div className="container container-narrow">
-          <SectionHeading 
+          <SectionHeading
             eyebrow="Technical Data"
             title="Carbonated Soda Specifications"
             center={true}
@@ -107,7 +111,7 @@ export default function Soda() {
       </section>
 
       {/* 4. FINAL CTA */}
-      <CTASection 
+      <CTASection
         title="Add Carbonated Soda to Your Product Portfolio"
         subtitle="Leverage existing retail routes to sell high-margin club soda alongside packaged drinking water."
         primaryBtnText="Start Your Brand Application"

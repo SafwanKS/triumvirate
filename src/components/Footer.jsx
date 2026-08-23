@@ -1,15 +1,17 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
-import { 
-  Phone, 
-  Mail, 
-  MapPin, 
-  ArrowUpRight, 
+import {
+  Phone,
+  Mail,
+  MapPin,
+  ArrowUpRight,
   ShieldCheck,
   Droplet,
   Compass
 } from 'lucide-react';
 import { COMPANY_INFO } from '../data/companyData';
+
+import Logo from '../../assets/logo.png'
 
 export default function Footer() {
   const currentYear = new Date().getFullYear();
@@ -20,10 +22,10 @@ export default function Footer() {
         {/* Brand Information */}
         <div className="footer-brand">
           <div className="brand-logo">
-            <div className="brand-emblem">T</div>
+            <div className="brand-emblem"><img src={Logo} alt="Logo" /></div>
             <div className="brand-text">
               <span className="brand-name">TRIUMVIRATE</span>
-              <span className="brand-tagline" style={{ color: 'var(--c-gold)' }}>MARKETING LLP</span>
+              {/* <span className="brand-tagline" style={{ color: 'var(--c-gold)' }}>MARKETING LLP</span> */}
             </div>
           </div>
           <p className="footer-brand-desc">
@@ -117,7 +119,7 @@ export default function Footer() {
       <div className="footer-legal-bar">
         <div className="container footer-legal-inner">
           <div>
-            © {currentYear} {COMPANY_INFO.name}. All Rights Reserved. (LLPIN: {COMPANY_INFO.llpin})
+            © {currentYear} {COMPANY_INFO.name}. All Rights Reserved. Developed by Safwan.
           </div>
           <div className="footer-bottom-links">
             <Link to="/about">About Us</Link>

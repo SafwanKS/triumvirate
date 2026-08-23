@@ -4,6 +4,7 @@ import PackagedWater from '../../assets/packaged-water.jpeg'
 import MineralWater from '../../assets/bottle-image.png'
 import SparklingWater from '../../assets/sparkling-water-can.png'
 import AlkalineWater from '../../assets/alkalin-water-can.png'
+import Soda from '../../assets/soda-bottle.png'
 
 export const COMPANY_INFO = {
   name: "TRIUMVIRATE MARKETING LLP",
@@ -68,7 +69,7 @@ export const NAVIGATION_LINKS = [
       { label: "Distributor Network", path: "/distributor", desc: "Regional supply chain & distribution hub network" }
     ]
   },
-  { label: "Dealership", path: "/dealership" },
+  // { label: "Dealership", path: "/dealership" },
   // { label: "Resources", path: "/resources" },
   { label: "FAQ", path: "/faq" },
   { label: "Contact", path: "/contact" }
@@ -133,7 +134,7 @@ export const PRODUCTS_CATALOG = [
       "Platform ready for future flavored soda extensions"
     ],
     path: "/products/soda",
-    image: "https://images.unsplash.com/photo-1622483767028-3f66f32aef97?auto=format&fit=crop&w=900&q=80"
+    image: Soda
   },
   // {
   //   id: "20l-water-jars",

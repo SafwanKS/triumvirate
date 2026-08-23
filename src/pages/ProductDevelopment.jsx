@@ -1,14 +1,14 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
-import { 
-  Package, 
-  Layers, 
-  Sparkles, 
-  ArrowRight, 
-  CheckCircle2, 
-  Factory, 
-  Boxes, 
-  ShieldCheck, 
+import {
+  Package,
+  Layers,
+  Sparkles,
+  ArrowRight,
+  CheckCircle2,
+  Factory,
+  Boxes,
+  ShieldCheck,
   Droplet,
   Settings
 } from 'lucide-react';
@@ -16,11 +16,13 @@ import Hero from '../components/Hero';
 import SectionHeading from '../components/SectionHeading';
 import CTASection from '../components/CTASection';
 
+import WaterBottle from '../../assets/bottle-without-sticker.jfif'
+
 export default function ProductDevelopment() {
   return (
     <div id="product-development-page">
       {/* 1. HERO */}
-      <Hero 
+      <Hero
         eyebrow="Industrial Engineering & Packaging"
         title="Bottle Selection, Packaging Systems, and Production Coordination."
         subtitle="Bridging the gap between creative visual concepts and industrial manufacturing reality—ensuring high-speed line compatibility, structural integrity, and exquisite shelf appeal."
@@ -30,14 +32,14 @@ export default function ProductDevelopment() {
         ]}
         primaryAction={{ label: 'Configure Your Packaging', path: '/start-your-brand', variant: 'gold' }}
         secondaryAction={{ label: 'Explore Products', path: '/products' }}
-        image="https://images.unsplash.com/photo-1548839140-29a749e1bc4e?auto=format&fit=crop&w=900&q=80"
+        image={WaterBottle}
         imageAlt="Bottle Moulds and Packaging Systems"
       />
 
       {/* 2. BOTTLE FORMATS & SKU PLANNING */}
       <section className="section" id="bottle-formats">
         <div className="container">
-          <SectionHeading 
+          <SectionHeading
             eyebrow="Format Matrix"
             title="Comprehensive Bottle Formats & Packaging Specifications"
             description="We support a full spectrum of consumer, dining, and bulk institutional beverage formats."
@@ -127,8 +129,8 @@ export default function ProductDevelopment() {
             </div>
 
             <div className="hero-visual-frame">
-              <img 
-                src="https://images.unsplash.com/photo-1523362628745-0c100150b504?auto=format&fit=crop&w=900&q=80" 
+              <img
+                src="https://images.unsplash.com/photo-1523362628745-0c100150b504?auto=format&fit=crop&w=900&q=80"
                 alt="Label Substrates and Bottle Geometry"
                 className="hero-visual-img"
                 style={{ height: '480px' }}
@@ -141,7 +143,7 @@ export default function ProductDevelopment() {
       {/* 4. PRODUCTION WORKFLOW */}
       <section className="section section-dark" id="production-workflow">
         <div className="container">
-          <SectionHeading 
+          <SectionHeading
             eyebrow="Manufacturing Protocol"
             title="The Technical Production & Bottling Workflow"
             description="How we coordinate manufacturing runs with certified bottling operations."
@@ -183,7 +185,7 @@ export default function ProductDevelopment() {
       </section>
 
       {/* 5. FINAL CTA */}
-      <CTASection 
+      <CTASection
         title="Ready to Engineer Your Bottle Packaging?"
         subtitle="Let's select the optimal moulds, preforms, and label substrates for your upcoming brand launch."
         primaryBtnText="Configure Your Brand"

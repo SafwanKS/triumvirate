@@ -1,11 +1,11 @@
 import React, { useState } from 'react';
 import { Link } from 'react-router-dom';
-import { 
-  Droplets, 
-  Sparkles, 
-  ArrowRight, 
-  CheckCircle2, 
-  ShieldCheck, 
+import {
+  Droplets,
+  Sparkles,
+  ArrowRight,
+  CheckCircle2,
+  ShieldCheck,
   Filter
 } from 'lucide-react';
 import Hero from '../components/Hero';
@@ -13,6 +13,9 @@ import SectionHeading from '../components/SectionHeading';
 import ProductCard from '../components/ProductCard';
 import CTASection from '../components/CTASection';
 import { PRODUCTS_CATALOG } from '../data/companyData';
+
+import Bottles from '../../assets/bottles.png'
+
 
 export default function Products() {
   const [filter, setFilter] = useState('all');
@@ -26,7 +29,7 @@ export default function Products() {
   return (
     <div id="products-page">
       {/* 1. HERO */}
-      <Hero 
+      <Hero
         eyebrow="Beverage Portfolio"
         title="Pure Hydration. Refined Refreshment."
         subtitle="Explore Triumvirate's commercial beverage and packaged water product portfolio—available for regional dealership, direct supply, and turnkey private brand incubation."
@@ -35,7 +38,8 @@ export default function Products() {
         ]}
         primaryAction={{ label: 'Start Your Water Brand', path: '/start-your-brand', variant: 'gold' }}
         secondaryAction={{ label: 'Apply For Dealership', path: '/dealership' }}
-        image="https://images.unsplash.com/photo-1548839140-29a749e1bc4e?auto=format&fit=crop&w=900&q=80"
+        image={Bottles}
+        contain={true}
         imageAlt="Triumvirate Beverage Portfolio"
       />
 
@@ -50,19 +54,19 @@ export default function Products() {
 
             {/* Filter Tabs */}
             <div className="filter-tabs" style={{ margin: 0 }}>
-              <button 
+              <button
                 className={`filter-tab ${filter === 'all' ? 'active' : ''}`}
                 onClick={() => setFilter('all')}
               >
                 All Products ({PRODUCTS_CATALOG.length})
               </button>
-              <button 
+              <button
                 className={`filter-tab ${filter === 'available' ? 'active' : ''}`}
                 onClick={() => setFilter('available')}
               >
                 Active Commercial ({PRODUCTS_CATALOG.filter(p => p.status === 'available').length})
               </button>
-              <button 
+              <button
                 className={`filter-tab ${filter === 'upcoming' ? 'active' : ''}`}
                 onClick={() => setFilter('upcoming')}
               >
@@ -84,7 +88,7 @@ export default function Products() {
       </section>
 
       {/* 3. FINAL CTA */}
-      <CTASection 
+      <CTASection
         title="Interested in Stocking or Customizing These Products?"
         subtitle="Connect with our commercial office in Thrissur, Kerala for bulk supply, dealership allocations, or custom private brand bottling."
         primaryBtnText="Start Your Own Brand"
