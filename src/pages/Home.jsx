@@ -93,7 +93,7 @@ export default function Home() {
             {/* LEFT SIDE: Brand Essence, Slogan & Natural Purity Badges */}
             <div className="nature-hero-left">
               <div className="nature-hero-badge">
-                <Droplets size={15} />
+                {/* <Droplets size={15} /> */}
                 <span>NATURAL MINERAL WATER • REFRESHED BY NATURE</span>
               </div>
 
@@ -204,11 +204,11 @@ export default function Home() {
               <div className="ticker-label">Recyclable PET & Cans</div>
               <div className="ticker-sub">BPA-safe virgin resin containers with tamper-proof seal closures</div>
             </div>
-            <div className="ticker-item">
+            {/* <div className="ticker-item">
               <div className="ticker-value">₹10.10 Cr</div>
               <div className="ticker-label">Scalable Project Scope</div>
               <div className="ticker-sub">Automated multi-SKU manufacturing with 100% Buy Back Guarantee</div>
-            </div>
+            </div> */}
           </div>
         </div>
       </section>

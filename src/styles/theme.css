@@ -666,7 +666,7 @@ p.lead {
   font-size: 0.92rem;
   font-weight: 600;
   color: rgba(255, 255, 255, 0.9);
-  border-radius: var(--radius-sm);
+  border-radius: var(--radius-pill);
   border: 1px solid transparent;
   transition: all var(--transition-fast);
 }
@@ -1027,19 +1027,21 @@ p.lead {
   display: inline-flex;
   align-items: center;
   gap: 8px;
-  padding: 6px 14px;
-  background: rgba(6, 78, 59, 0.75);
-  border: 1px solid rgba(217, 169, 26, 0.45);
+  /* padding: 6px 14px; */
+  /* background: rgba(6, 78, 59, 0.75); */
+  /* border: 1px solid rgba(217, 169, 26, 0.45); */
   color: var(--c-gold);
-  font-size: 0.8rem;
+  font-size: 0.65rem;
   font-weight: 700;
   text-transform: uppercase;
   letter-spacing: 0.09em;
-  margin-bottom: 20px;
-  border-radius: var(--radius-sm);
+  /* margin-bottom: 20px; */
+  border-radius: var(--radius-pill);
   width: fit-content;
   backdrop-filter: blur(8px);
   box-shadow: 0 4px 14px rgba(0, 0, 0, 0.2);
+
+  padding-left: 2px;
 }
 
 .nature-hero-left h1 {
@@ -2643,7 +2645,7 @@ textarea.form-control {
 
 .ticker-grid {
   display: grid;
-  grid-template-columns: repeat(4, 1fr);
+  grid-template-columns: repeat(3, 1fr);
   gap: 24px;
 }
 
@@ -3868,7 +3870,7 @@ textarea.form-control {
 .innovation-lead-text {
   font-size: 0.98rem;
   font-weight: 600;
-  color: var(--c-forest);
+  color: var(--c-text-light) !important;
   margin-top: 8px;
   margin-bottom: 8px;
   line-height: 1.45;
@@ -3876,7 +3878,7 @@ textarea.form-control {
 
 .innovation-desc {
   font-size: 0.9rem;
-  color: var(--c-text-muted);
+  color: var(--c-text-light) !important;
   line-height: 1.55;
   margin-bottom: 16px;
 }
