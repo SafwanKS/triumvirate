@@ -52,7 +52,7 @@ export const NAVIGATION_LINKS = [
       { label: "Alkaline Water", path: "/products/alkaline-water", desc: "Upcoming balanced pH enhanced hydration" }
     ]
   },
-  { label: "How It Works", path: "/solutions/brand-launch" },
+  // { label: "How It Works", path: "/solutions/brand-launch" },
   {
     label: "Business",
     path: "/business-opportunity",

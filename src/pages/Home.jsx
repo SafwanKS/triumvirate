@@ -45,6 +45,8 @@ import {
 import HeroBg from '../../assets/hero-bg.png'
 import BottleImg from '../../assets/bottle-image.png'
 import Bottles from '../../assets/bottles.png'
+import SparklingCan from "../../assets/sparkling-water-can.png"
+import AlkalineCan from "../../assets/alkalin-water-can.png"
 
 export default function Home() {
   const [activeCategory, setActiveCategory] = useState('all');
@@ -304,78 +306,156 @@ export default function Home() {
             center={true}
           />
 
-          <div className="cans-duel-grid">
-            {/* 1. SPARKLING WATER CAN */}
-            <div className="can-card sparkling">
-              <div className="can-card-header">
+          <div className="innovations-showcase-container">
+            {/* 1. SPARKLING WATER: Image Left, Details Right */}
+            <div className="innovation-product-card sparkling" id="card-sparkling-water">
+              <div className="innovation-media-col">
+                <img
+                  src={SparklingCan}
+                  alt="Triumvirate Sparkling Water 330ml Sleek Aluminium Can"
+                  className="innovation-media-img"
+                />
+                <div className="innovation-media-overlay"></div>
+                <div className="innovation-media-badge-top">
+                  <span className="can-pill-tag emerald">
+                    <Sparkles size={14} />
+                    <span>Micro-Effervescent</span>
+                  </span>
+                </div>
+                <div className="innovation-media-badge-bottom">
+                  <span className="can-pill-tag glass-dark">330ml Sleek Can</span>
+                  <span className="can-pill-tag emerald">0 Sugar • 0 Cal</span>
+                </div>
+              </div>
+
+              <div className="innovation-content-col">
                 <div>
-                  <span className="eyebrow" style={{ color: '#15803D' }}>Naturally Carbonated</span>
-                  <h3 className="can-title">Triumvirate Sparkling Water</h3>
+                  <div className="innovation-header-row">
+                    <div>
+                      <span className="eyebrow" style={{ color: '#16A34A' }}>Naturally Carbonated</span>
+                      <h3 className="innovation-title">Triumvirate Sparkling Water</h3>
+                    </div>
+                    <span className="can-pill-tag emerald" style={{ fontSize: '0.78rem' }}>Coming Soon</span>
+                  </div>
+
+                  <p className="innovation-lead-text">
+                    Pure & refreshing naturally sparkling water crafted to elevate every sip.
+                  </p>
+
+                  <p className="innovation-desc">
+                    Engineered with gentle micro-effervescence and crisp mountain mineral notes. Designed to cleanse the palate between culinary courses, enhance cocktail blends, and provide a sophisticated zero-calorie non-alcoholic refresher for fine restaurants, luxury lounges, and conscious everyday consumers.
+                  </p>
+
+                  <div className="innovation-specs-grid">
+                    <div className="innovation-spec-item">
+                      <CheckCircle2 size={16} color="#16A34A" style={{ flexShrink: 0, marginTop: '2px' }} />
+                      <span><strong>Packaging:</strong> 330ml Sleek Aluminium Can</span>
+                    </div>
+                    <div className="innovation-spec-item">
+                      <CheckCircle2 size={16} color="#16A34A" style={{ flexShrink: 0, marginTop: '2px' }} />
+                      <span><strong>Carbonation:</strong> 2.8–3.2 GV Micro-Bubbles</span>
+                    </div>
+                    <div className="innovation-spec-item">
+                      <CheckCircle2 size={16} color="#16A34A" style={{ flexShrink: 0, marginTop: '2px' }} />
+                      <span><strong>Nutrition:</strong> 0 Sugar • 0 Calories • Pure</span>
+                    </div>
+                    <div className="innovation-spec-item">
+                      <CheckCircle2 size={16} color="#16A34A" style={{ flexShrink: 0, marginTop: '2px' }} />
+                      <span><strong>Channels:</strong> Fine Dining, Cafes & Retail</span>
+                    </div>
+                  </div>
                 </div>
-                <span className="can-badge-spark">Coming Soon</span>
-              </div>
-              <div className="can-card-body">
-                <p className="can-desc">
-                  Pure & refreshing naturally sparkling water crafted to elevate every sip. Engineered with delicate micro-effervescence and crisp mountain mineral notes for fine dining and lifestyle refreshment.
-                </p>
-                <div className="can-specs-list">
-                  <div className="can-spec-item">
-                    <CheckCircle2 size={16} color="#15803D" />
-                    <span><strong>Volume:</strong> 330 ml Sleek Emerald Can</span>
+
+                <div className="innovation-actions-row">
+                  <div style={{ fontSize: '0.84rem', color: 'var(--c-text-muted)', fontWeight: 600 }}>
+                    100% Infinitely Recyclable Eco-Can
                   </div>
-                  <div className="can-spec-item">
-                    <CheckCircle2 size={16} color="#15803D" />
-                    <span><strong>Profile:</strong> Pure • Refreshing • Revitalizing</span>
-                  </div>
-                  <div className="can-spec-item">
-                    <CheckCircle2 size={16} color="#15803D" />
-                    <span><strong>Sugar & Calories:</strong> 0 Sugar • 0 Calories • 100% Pure</span>
+                  <div style={{ display: 'flex', gap: '12px', alignItems: 'center' }}>
+                    <Link to="/contact" className="btn btn-outline btn-sm">
+                      <span>Pre-Book Dealership</span>
+                    </Link>
+                    <Link to="/products/sparkling-water" className="btn btn-primary btn-sm" style={{ background: '#16A34A', borderColor: '#16A34A' }}>
+                      <span>View Specifications</span>
+                      <ArrowRight size={14} />
+                    </Link>
                   </div>
                 </div>
-              </div>
-              <div className="can-card-footer">
-                <span style={{ fontSize: '0.84rem', fontWeight: 600, color: 'var(--c-text-muted)' }}>Dining & Premium Retail SKU</span>
-                <Link to="/products/sparkling-water" className="text-link" style={{ color: '#15803D' }}>
-                  <span>View Details</span>
-                  <ArrowRight size={14} />
-                </Link>
               </div>
             </div>
 
-            {/* 2. ALKALINE WATER CAN */}
-            <div className="can-card alkaline">
-              <div className="can-card-header">
+            {/* 2. ALKALINE WATER: Details Left, Image Right */}
+            <div className="innovation-product-card reversed alkaline" id="card-alkaline-water">
+              <div className="innovation-content-col">
                 <div>
-                  <span className="eyebrow" style={{ color: '#0284C7' }}>Ionized Alkaline Water</span>
-                  <h3 className="can-title">Triumvirate Alkaline Water</h3>
+                  <div className="innovation-header-row">
+                    <div>
+                      <span className="eyebrow" style={{ color: '#0284C7' }}>Ionized Alkaline Water</span>
+                      <h3 className="innovation-title">Triumvirate Alkaline Water (pH 8.5+)</h3>
+                    </div>
+                    <span className="can-pill-tag blue" style={{ fontSize: '0.78rem' }}>pH 8.5+ Ionized</span>
+                  </div>
+
+                  <p className="innovation-lead-text">
+                    Ionized alkaline water formulated to balance, hydrate, and rejuvenate.
+                  </p>
+
+                  <p className="innovation-desc">
+                    Engineered to counteract dietary acidity, optimize metabolic equilibrium, and deliver superior cellular hydration. Enriched with bio-available electrolytes (Magnesium Mg²⁺ and Potassium K⁺) for active fitness recovery, sustained mental focus, and everyday bodily wellness with a silky smooth finish.
+                  </p>
+
+                  <div className="innovation-specs-grid">
+                    <div className="innovation-spec-item">
+                      <CheckCircle2 size={16} color="#0284C7" style={{ flexShrink: 0, marginTop: '2px' }} />
+                      <span><strong>pH Target:</strong> Stable pH 8.5 to 9.0 Baseline</span>
+                    </div>
+                    <div className="innovation-spec-item">
+                      <CheckCircle2 size={16} color="#0284C7" style={{ flexShrink: 0, marginTop: '2px' }} />
+                      <span><strong>Electrolytes:</strong> Infused Mg²⁺ & K⁺ Minerals</span>
+                    </div>
+                    <div className="innovation-spec-item">
+                      <CheckCircle2 size={16} color="#0284C7" style={{ flexShrink: 0, marginTop: '2px' }} />
+                      <span><strong>Format:</strong> 330ml Glacier Matte Aluminium Can</span>
+                    </div>
+                    <div className="innovation-spec-item">
+                      <CheckCircle2 size={16} color="#0284C7" style={{ flexShrink: 0, marginTop: '2px' }} />
+                      <span><strong>Benefits:</strong> Cellular Hydration & Vitality</span>
+                    </div>
+                  </div>
                 </div>
-                <span className="can-badge-ph">pH 8.5+ Alkaline</span>
-              </div>
-              <div className="can-card-body">
-                <p className="can-desc">
-                  Ionized alkaline water formulated to balance, hydrate, and rejuvenate. Enriched with essential electrolytes to deliver superior cellular hydration, boost daily energy, and support overall bodily wellness.
-                </p>
-                <div className="can-specs-list">
-                  <div className="can-spec-item">
-                    <CheckCircle2 size={16} color="#0284C7" />
-                    <span><strong>Volume:</strong> 330 ml Sleek Glacier Matte Can</span>
+
+                <div className="innovation-actions-row">
+                  <div style={{ fontSize: '0.84rem', color: 'var(--c-text-muted)', fontWeight: 600 }}>
+                    UV-Protected Ionized Canning
                   </div>
-                  <div className="can-spec-item">
-                    <CheckCircle2 size={16} color="#0284C7" />
-                    <span><strong>Electrolytes:</strong> Infused with Mg²⁺, K⁺ & Active Minerals</span>
-                  </div>
-                  <div className="can-spec-item">
-                    <CheckCircle2 size={16} color="#0284C7" />
-                    <span><strong>Health Function:</strong> Rapid hydration & pH equilibrium</span>
+                  <div style={{ display: 'flex', gap: '12px', alignItems: 'center' }}>
+                    <Link to="/contact" className="btn btn-outline btn-sm">
+                      <span>Pre-Book Dealership</span>
+                    </Link>
+                    <Link to="/products/alkaline-water" className="btn btn-primary btn-sm" style={{ background: '#0284C7', borderColor: '#0284C7' }}>
+                      <span>View 5 Wellness Pillars</span>
+                      <ArrowRight size={14} />
+                    </Link>
                   </div>
                 </div>
               </div>
-              <div className="can-card-footer">
-                <span style={{ fontSize: '0.84rem', fontWeight: 600, color: 'var(--c-text-muted)' }}>Wellness & Fitness SKU</span>
-                <Link to="/products/alkaline-water" className="text-link" style={{ color: '#0284C7' }}>
-                  <span>View Details</span>
-                  <ArrowRight size={14} />
-                </Link>
+
+              <div className="innovation-media-col">
+                <img
+                  src={AlkalineCan}
+                  alt="Triumvirate Alkaline Water pH 8.5+ 330ml Sleek Can"
+                  className="innovation-media-img"
+                />
+                <div className="innovation-media-overlay"></div>
+                <div className="innovation-media-badge-top">
+                  <span className="can-pill-tag blue">
+                    <Zap size={14} />
+                    <span>Electrolyte Infused</span>
+                  </span>
+                </div>
+                <div className="innovation-media-badge-bottom">
+                  <span className="can-pill-tag glass-dark">330ml Sleek Can</span>
+                  <span className="can-pill-tag blue">pH 8.5+ Alkaline</span>
+                </div>
               </div>
             </div>
           </div>
@@ -402,12 +482,6 @@ export default function Home() {
               <div className="wellness-icon-wrap"><HeartPulse size={22} /></div>
               <div className="wellness-label">Supports Overall Wellness</div>
             </div>
-          </div>
-
-          <div style={{ textAlign: 'center', marginTop: '32px' }}>
-            <span style={{ color: 'var(--c-gold)', fontFamily: 'var(--font-heading)', letterSpacing: '0.12em', fontSize: '0.9rem', textTransform: 'uppercase', fontWeight: 700 }}>
-              A PURER YOU. EVERYDAY.
-            </span>
           </div>
         </div>
       </section>

@@ -15,9 +15,9 @@ export default function ProductCard({ product }) {
             <span className="badge badge-forest">Active Portfolio</span>
           )}
         </div>
-        <img 
-          src={product.image} 
-          alt={product.name} 
+        <img
+          src={product.image}
+          alt={product.name}
           className="product-card-img"
           loading="lazy"
         />

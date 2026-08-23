@@ -14,6 +14,7 @@ import {
   ShieldCheck
 } from 'lucide-react';
 import { COMPANY_INFO, NAVIGATION_LINKS } from '../data/companyData';
+import logoImg from '../../assets/logo.png';
 
 export default function Header() {
   const [scrolled, setScrolled] = useState(false);
@@ -76,7 +77,7 @@ export default function Header() {
           {/* Logo / Brand Name */}
           <Link to="/" className="brand-logo" id="header-brand-logo">
             <div className="brand-emblem">
-              <img src="../../../assets/logo.png" alt="triumvirate logo" />
+              <img src={logoImg} alt="Triumvirate logo" className="brand-logo-img" />
             </div>
             <div className="brand-text">
               <span className="brand-name">TRIUMVIRATE</span>
@@ -164,10 +165,11 @@ export default function Header() {
           <div className="mobile-nav-drawer" id="mobile-nav-drawer">
             <div className="mobile-nav-header">
               <div className="brand-logo">
-                <div className="brand-emblem">T</div>
+                <div className="brand-emblem">
+                  <img src={logoImg} alt="Triumvirate logo" className="brand-logo-img" />
+                </div>
                 <div className="brand-text">
                   <span className="brand-name">TRIUMVIRATE</span>
-                  <span className="brand-tagline">MARKETING LLP</span>
                 </div>
               </div>
               <button

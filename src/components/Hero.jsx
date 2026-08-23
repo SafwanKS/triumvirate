@@ -11,7 +11,7 @@ export default function Hero({
   breadcrumbs = [],
   image,
   imageAlt,
-  dark = false,
+  dark = true,
   badgeText,
   compact = false,
   id = "page-hero"
