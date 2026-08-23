@@ -64,7 +64,7 @@ export const NAVIGATION_LINKS = [
     path: "/business-opportunity",
     children: [
       { label: "Start Your Brand", path: "/start-your-brand", desc: "Custom brand launch incubation program" },
-      { label: "Business Opportunity", path: "/business-opportunity", desc: "Packaged drinking water industry business dynamics" },
+      // { label: "Business Opportunity", path: "/business-opportunity", desc: "Packaged drinking water industry business dynamics" },
       { label: "Dealership Opportunities", path: "/dealership", desc: "Local territory dealership partnership" },
       { label: "Distributor Network", path: "/distributor", desc: "Regional supply chain & distribution hub network" }
     ]
