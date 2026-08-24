@@ -101,27 +101,27 @@ export default function Home() {
             >
               <motion.div
                 className="nature-hero-badge"
-                variants={{ hidden: { opacity: 0, y: -16 }, visible: { opacity: 1, y: 0, transition: { duration: 0.75, ease: [0.22,1,0.36,1] } } }}
+                variants={{ hidden: { opacity: 0, y: -16 }, visible: { opacity: 1, y: 0, transition: { duration: 0.75, ease: [0.22, 1, 0.36, 1] } } }}
               >
                 <span>NATURAL MINERAL WATER • REFRESHED BY NATURE</span>
               </motion.div>
 
               <motion.h1
-                variants={{ hidden: { opacity: 0, y: 32 }, visible: { opacity: 1, y: 0, transition: { duration: 1.05, ease: [0.22,1,0.36,1] } } }}
+                variants={{ hidden: { opacity: 0, y: 32 }, visible: { opacity: 1, y: 0, transition: { duration: 1.05, ease: [0.22, 1, 0.36, 1] } } }}
               >
                 PURE BY NATURE. <br /> PERFECT FOR LIFE.
               </motion.h1>
 
               <motion.p
                 className="hero-lead"
-                variants={{ hidden: { opacity: 0, y: 24 }, visible: { opacity: 1, y: 0, transition: { duration: 0.9, ease: [0.22,1,0.36,1] } } }}
+                variants={{ hidden: { opacity: 0, y: 24 }, visible: { opacity: 1, y: 0, transition: { duration: 0.9, ease: [0.22, 1, 0.36, 1] } } }}
               >
                 Sourced from deep within protected natural springs, Triumvirate Natural Mineral Water is untouched by pollution and rich in essential minerals. Every drop is a promise of purity, refreshed by nature.
               </motion.p>
 
               <motion.div
                 className="hero-actions"
-                variants={{ hidden: { opacity: 0, y: 20 }, visible: { opacity: 1, y: 0, transition: { duration: 0.8, ease: [0.22,1,0.36,1] } } }}
+                variants={{ hidden: { opacity: 0, y: 20 }, visible: { opacity: 1, y: 0, transition: { duration: 0.8, ease: [0.22, 1, 0.36, 1] } } }}
               >
                 <a href="#beverage-collection" className="btn btn-gold btn-lg">
                   <span>Explore Beverages</span>
@@ -134,7 +134,7 @@ export default function Home() {
 
               <motion.div
                 className="nature-hero-pills"
-                variants={{ hidden: { opacity: 0, y: 16 }, visible: { opacity: 1, y: 0, transition: { duration: 0.8, ease: [0.22,1,0.36,1] } } }}
+                variants={{ hidden: { opacity: 0, y: 16 }, visible: { opacity: 1, y: 0, transition: { duration: 0.8, ease: [0.22, 1, 0.36, 1] } } }}
               >
                 <div className="purity-pill-item">
                   <div className="purity-pill-dot"><Check size={12} /></div>
@@ -153,9 +153,9 @@ export default function Home() {
 
             <motion.div
               className="nature-hero-center"
-              initial={{ opacity: 0, scale: 0.9, y: 30 }}
-              animate={{ opacity: 1, scale: 1, y: 0 }}
-              transition={{ duration: 1.3, delay: 0.5, ease: [0.22, 1, 0.36, 1] }}
+              initial={{ opacity: 0, x: 30 }}
+              animate={{ opacity: 1, x: 0 }}
+              transition={{ duration: 1.3, delay: 0.15, ease: [0.22, 1, 0.36, 1] }}
             >
               <div className="bottle-frame">
                 <img
