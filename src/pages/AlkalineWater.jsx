@@ -16,6 +16,7 @@ import {
 import Hero from '../components/Hero';
 import SectionHeading from '../components/SectionHeading';
 import CTASection from '../components/CTASection';
+import AnimatedSection from '../components/AnimatedSection';
 
 import AlkalineWaterImage from '../../assets/alkalin-water-can.png'
 
@@ -40,7 +41,7 @@ export default function AlkalineWater() {
       />
 
       {/* 2. PRODUCT STORY & 5 WELLNESS PILLARS */}
-      <section className="section" id="alkaline-story">
+      <AnimatedSection as="section" className="section" id="alkaline-story" direction="up" duration={0.65}>
         <div className="container">
           <div className="disclaimer-box" style={{ marginBottom: '32px' }}>
             <strong>Upcoming Launch Notice:</strong> Triumvirate Alkaline Water (pH 8.5+) in 330ml sleek matte cans is currently undergoing pilot ionization batch testing. Territory dealership pre-booking is active.
@@ -96,10 +97,10 @@ export default function AlkalineWater() {
             </div>
           </div>
         </div>
-      </section>
+      </AnimatedSection>
 
       {/* 3. THE 5 WELLNESS PILLARS */}
-      <section className="section section-alt" id="wellness-pillars">
+      <AnimatedSection as="section" className="section section-alt" id="wellness-pillars" direction="up" duration={0.65}>
         <div className="container">
           <SectionHeading
             eyebrow="Functional Wellness"
@@ -146,10 +147,10 @@ export default function AlkalineWater() {
             </span>
           </div>
         </div>
-      </section>
+      </AnimatedSection>
 
       {/* 4. TECHNICAL SPECIFICATIONS TABLE */}
-      <section className="section" id="specifications">
+      <AnimatedSection as="section" className="section" id="specifications" direction="up" duration={0.65}>
         <div className="container container-narrow">
           <SectionHeading
             eyebrow="Technical Data"
@@ -190,7 +191,7 @@ export default function AlkalineWater() {
             </tbody>
           </table>
         </div>
-      </section>
+      </AnimatedSection>
 
       {/* 5. FINAL CTA */}
       <CTASection

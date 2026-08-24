@@ -16,6 +16,7 @@ import {
 import Hero from '../components/Hero';
 import SectionHeading from '../components/SectionHeading';
 import CTASection from '../components/CTASection';
+import AnimatedSection from '../components/AnimatedSection';
 
 export default function BrandDevelopment() {
   return (
@@ -36,7 +37,7 @@ export default function BrandDevelopment() {
       />
 
       {/* 2. WHY BEVERAGE BRANDING MATTERS */}
-      <section className="section" id="beverage-branding">
+      <AnimatedSection as="section" className="section" id="beverage-branding" direction="up" duration={0.65}>
         <div className="container">
           <div className="grid-asymmetric-left">
             <div>
@@ -81,10 +82,10 @@ export default function BrandDevelopment() {
             </div>
           </div>
         </div>
-      </section>
+      </AnimatedSection>
 
       {/* 3. THE BRANDING PILLARS */}
-      <section className="section section-alt" id="branding-pillars">
+      <AnimatedSection as="section" className="section section-alt" id="branding-pillars" direction="up" duration={0.65}>
         <div className="container">
           <SectionHeading 
             eyebrow="Creative Capabilities"
@@ -143,7 +144,7 @@ export default function BrandDevelopment() {
             </div>
           </div>
         </div>
-      </section>
+      </AnimatedSection>
 
       {/* 4. FINAL CTA */}
       <CTASection 

@@ -1,5 +1,7 @@
 import React, { useState } from 'react';
 import { Link } from 'react-router-dom';
+import { motion } from 'motion/react';
+import AnimatedSection, { StaggerContainer, AnimatedItem } from '../components/AnimatedSection';
 import {
   ArrowRight,
   ShieldCheck,
@@ -91,19 +93,36 @@ export default function Home() {
           <div className="nature-hero-grid">
 
             {/* LEFT SIDE: Brand Essence, Slogan & Natural Purity Badges */}
-            <div className="nature-hero-left">
-              <div className="nature-hero-badge">
-                {/* <Droplets size={15} /> */}
+            <motion.div
+              className="nature-hero-left"
+              initial="hidden"
+              animate="visible"
+              variants={{ hidden: {}, visible: { transition: { staggerChildren: 0.18, delayChildren: 0.15 } } }}
+            >
+              <motion.div
+                className="nature-hero-badge"
+                variants={{ hidden: { opacity: 0, y: -16 }, visible: { opacity: 1, y: 0, transition: { duration: 0.75, ease: [0.22,1,0.36,1] } } }}
+              >
                 <span>NATURAL MINERAL WATER • REFRESHED BY NATURE</span>
-              </div>
+              </motion.div>
 
-              <h1>PURE BY NATURE. <br /> PERFECT FOR LIFE.</h1>
+              <motion.h1
+                variants={{ hidden: { opacity: 0, y: 32 }, visible: { opacity: 1, y: 0, transition: { duration: 1.05, ease: [0.22,1,0.36,1] } } }}
+              >
+                PURE BY NATURE. <br /> PERFECT FOR LIFE.
+              </motion.h1>
 
-              <p className="hero-lead">
+              <motion.p
+                className="hero-lead"
+                variants={{ hidden: { opacity: 0, y: 24 }, visible: { opacity: 1, y: 0, transition: { duration: 0.9, ease: [0.22,1,0.36,1] } } }}
+              >
                 Sourced from deep within protected natural springs, Triumvirate Natural Mineral Water is untouched by pollution and rich in essential minerals. Every drop is a promise of purity, refreshed by nature.
-              </p>
+              </motion.p>
 
-              <div className="hero-actions">
+              <motion.div
+                className="hero-actions"
+                variants={{ hidden: { opacity: 0, y: 20 }, visible: { opacity: 1, y: 0, transition: { duration: 0.8, ease: [0.22,1,0.36,1] } } }}
+              >
                 <a href="#beverage-collection" className="btn btn-gold btn-lg">
                   <span>Explore Beverages</span>
                   <ArrowRight size={18} className="btn-icon" />
@@ -111,9 +130,12 @@ export default function Home() {
                 <Link to="/dealership" className="btn btn-outline-white btn-lg">
                   <span>Become a Stockist</span>
                 </Link>
-              </div>
+              </motion.div>
 
-              <div className="nature-hero-pills">
+              <motion.div
+                className="nature-hero-pills"
+                variants={{ hidden: { opacity: 0, y: 16 }, visible: { opacity: 1, y: 0, transition: { duration: 0.8, ease: [0.22,1,0.36,1] } } }}
+              >
                 <div className="purity-pill-item">
                   <div className="purity-pill-dot"><Check size={12} /></div>
                   <span><strong>Naturally Pure</strong> — Sourced from protected deep spring aquifers</span>
@@ -126,9 +148,15 @@ export default function Home() {
                   <div className="purity-pill-dot"><Check size={12} /></div>
                   <span><strong>Eco-Friendly Bottle</strong> — 100% recyclable food-grade virgin PET</span>
                 </div>
-              </div>
-            </div>
-            <div className="nature-hero-center">
+              </motion.div>
+            </motion.div>
+
+            <motion.div
+              className="nature-hero-center"
+              initial={{ opacity: 0, scale: 0.9, y: 30 }}
+              animate={{ opacity: 1, scale: 1, y: 0 }}
+              transition={{ duration: 1.3, delay: 0.5, ease: [0.22, 1, 0.36, 1] }}
+            >
               <div className="bottle-frame">
                 <img
                   src={Bottles}
@@ -136,7 +164,7 @@ export default function Home() {
                   className="hero-bottle-image"
                 />
               </div>
-            </div>
+            </motion.div>
 
             {/* RIGHT SIDE: Product Specifications & Turnkey Incubation Highlight */}
             {/* <div className="nature-hero-right">
@@ -186,76 +214,76 @@ export default function Home() {
       {/* =========================================================================
           2. PRO STATS TICKER BAR (AUTHENTIC SPECS)
           ========================================================================= */}
-      <section className="pro-stats-ticker">
+      <AnimatedSection as="section" className="pro-stats-ticker" direction="up" duration={0.9}>
         <div className="container">
-          <div className="ticker-grid">
-            <div className="ticker-item">
+          <StaggerContainer as="div" className="ticker-grid" stagger={0.16} delay={0.08}>
+            <AnimatedItem as="div" className="ticker-item" duration={0.8}>
               <div className="ticker-value">8-Stage</div>
               <div className="ticker-label">Precision Purification</div>
               <div className="ticker-sub">Multi-barrier RO, sub-micron filtration & controlled ozonation</div>
-            </div>
-            <div className="ticker-item">
+            </AnimatedItem>
+            <AnimatedItem as="div" className="ticker-item" duration={0.8}>
               <div className="ticker-value">7.4 pH</div>
               <div className="ticker-label">Balanced Mineral Profile</div>
               <div className="ticker-sub">Infused with essential food-grade Magnesium (Mg²⁺) & Potassium (K⁺)</div>
-            </div>
-            <div className="ticker-item">
+            </AnimatedItem>
+            <AnimatedItem as="div" className="ticker-item" duration={0.8}>
               <div className="ticker-value">100%</div>
               <div className="ticker-label">Recyclable PET & Cans</div>
               <div className="ticker-sub">BPA-safe virgin resin containers with tamper-proof seal closures</div>
-            </div>
-            {/* <div className="ticker-item">
+            </AnimatedItem>
+            {/* <AnimatedItem as="div" className="ticker-item">
               <div className="ticker-value">₹10.10 Cr</div>
               <div className="ticker-label">Scalable Project Scope</div>
               <div className="ticker-sub">Automated multi-SKU manufacturing with 100% Buy Back Guarantee</div>
-            </div> */}
-          </div>
+            </AnimatedItem> */}
+          </StaggerContainer>
         </div>
-      </section>
+      </AnimatedSection>
 
       {/* =========================================================================
           3. FOUR PILLARS OF NATURAL PURITY STRIP
           ========================================================================= */}
-      <section className="trust-strip">
-        <div className="container trust-strip-inner">
-          <div className="trust-item">
+      <AnimatedSection as="section" className="trust-strip" direction="up" duration={0.9}>
+        <StaggerContainer as="div" className="container trust-strip-inner" stagger={0.16} delay={0.08}>
+          <AnimatedItem as="div" className="trust-item" duration={0.8}>
             <div className="trust-icon-box"><Droplets size={24} /></div>
             <div>
               <div className="trust-title">Naturally Pure</div>
               <div className="trust-desc">Sourced from deep protected springs, untouched by pollution</div>
             </div>
-          </div>
+          </AnimatedItem>
 
-          <div className="trust-item">
+          <AnimatedItem as="div" className="trust-item" duration={0.8}>
             <div className="trust-icon-box"><Activity size={24} /></div>
             <div>
               <div className="trust-title">Mineral Rich</div>
               <div className="trust-desc">Naturally contains essential minerals for a healthier, active you</div>
             </div>
-          </div>
+          </AnimatedItem>
 
-          <div className="trust-item">
+          <AnimatedItem as="div" className="trust-item" duration={0.8}>
             <div className="trust-icon-box"><Sparkles size={24} /></div>
             <div>
               <div className="trust-title">Refreshing Taste</div>
               <div className="trust-desc">Crisp, clean, smooth palate and thirst-quenching relief in every sip</div>
             </div>
-          </div>
+          </AnimatedItem>
 
-          <div className="trust-item">
+          <AnimatedItem as="div" className="trust-item" duration={0.8}>
             <div className="trust-icon-box"><HeartPulse size={24} /></div>
             <div>
               <div className="trust-title">Good For You</div>
               <div className="trust-desc">Stay hydrated. Stay healthy. Stay natural. Everyday vitality.</div>
             </div>
-          </div>
-        </div>
-      </section>
+          </AnimatedItem>
+        </StaggerContainer>
+      </AnimatedSection>
 
       {/* =========================================================================
           4. PRIMARY SHOWCASE: THE BEVERAGE COLLECTION & PRODUCT GALLERY
           ========================================================================= */}
-      <section className="section" id="beverage-collection">
+      <AnimatedSection as="section" className="section" id="beverage-collection" direction="up" duration={0.95}>
         <div className="container">
           <SectionHeading
             eyebrow="The Beverage Collection"
@@ -291,12 +319,12 @@ export default function Home() {
             </Link>
           </div>
         </div>
-      </section>
+      </AnimatedSection>
 
       {/* =========================================================================
           5. UPCOMING INNOVATIONS: SLEEK CANS SHOWCASE (SPARKLING & ALKALINE)
           ========================================================================= */}
-      <section className="section section-dark" id="upcoming-innovations">
+      <AnimatedSection as="section" className="section section-dark" id="upcoming-innovations" direction="up" duration={0.95}>
         <div className="container">
           <SectionHeading
             eyebrow="Upcoming Product Innovations"
@@ -484,8 +512,8 @@ export default function Home() {
             </div>
           </div>
         </div>
-      </section>
-      <section className="section" id="bottle-formats">
+      </AnimatedSection>
+      <AnimatedSection as="section" className="section" id="bottle-formats" direction="up" duration={0.95}>
         <div className="container">
           <SectionHeading
             eyebrow="Packaging Configurations"
@@ -537,12 +565,12 @@ export default function Home() {
             </div>
           </div>
         </div>
-      </section>
+      </AnimatedSection>
 
       {/* =========================================================================
           8. WATER CHEMISTRY & MINERAL PROFILE ANALYZER
           ========================================================================= */}
-      <section className="section section-alt" id="water-chemistry">
+      <AnimatedSection as="section" className="section section-alt" id="water-chemistry" direction="up" duration={0.95}>
         <div className="container">
           <SectionHeading
             eyebrow="Water Science & Purity"
@@ -647,12 +675,12 @@ export default function Home() {
             </div>
           </div>
         </div>
-      </section>
+      </AnimatedSection>
 
       {/* =========================================================================
           9. LUXURY HORECA & CORPORATE PRIVATE LABEL SUPPLY
           ========================================================================= */}
-      <section className="section" id="horeca-private-label">
+      <AnimatedSection as="section" className="section" id="horeca-private-label" direction="up" duration={0.95}>
         <div className="container">
           <div className="horeca-banner">
             <div className="horeca-glow" />
@@ -712,12 +740,12 @@ export default function Home() {
 
           </div>
         </div>
-      </section>
+      </AnimatedSection>
 
       {/* =========================================================================
           10. TURNKEY BUSINESS INCUBATION (ZERO FACTORY CAPEX BRAND LAUNCH)
           ========================================================================= */}
-      <section className="section section-dark" id="incubation-services">
+      <AnimatedSection as="section" className="section section-dark" id="incubation-services" direction="up" duration={0.95}>
         <div className="container">
           <SectionHeading
             eyebrow="Turnkey Business Incubation"
@@ -778,7 +806,7 @@ export default function Home() {
             </Link>
           </div>
         </div>
-      </section>
+      </AnimatedSection>
 
       {/* =========================================================================
           11. DEALERSHIP OPPORTUNITY & PROFIT ESTIMATOR
@@ -787,7 +815,7 @@ export default function Home() {
       {/* =========================================================================
           12. SUSTAINABILITY & CIRCULAR PACKAGING
           ========================================================================= */}
-      <section className="section section-alt" id="sustainability">
+      <AnimatedSection as="section" className="section section-alt" id="sustainability" direction="up" duration={0.95}>
         <div className="container">
           <SectionHeading
             eyebrow="Environmental Stewardship"
@@ -822,12 +850,12 @@ export default function Home() {
             </div>
           </div>
         </div>
-      </section>
+      </AnimatedSection>
 
       {/* =========================================================================
           13. FREQUENTLY ASKED QUESTIONS (FAQ)
           ========================================================================= */}
-      <section className="section" id="home-faq">
+      <AnimatedSection as="section" className="section" id="home-faq" direction="up" duration={0.95}>
         <div className="container">
           <SectionHeading
             eyebrow="Common Inquiries"
@@ -846,7 +874,7 @@ export default function Home() {
             </div>
           </div>
         </div>
-      </section>
+      </AnimatedSection>
 
       {/* =========================================================================
           14. FINAL MASTER CTA BANNER

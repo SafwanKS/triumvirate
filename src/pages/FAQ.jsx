@@ -12,6 +12,7 @@ import Hero from '../components/Hero';
 import SectionHeading from '../components/SectionHeading';
 import FAQAccordion from '../components/FAQAccordion';
 import CTASection from '../components/CTASection';
+import AnimatedSection from '../components/AnimatedSection';
 import { FAQ_ITEMS } from '../data/companyData';
 
 export default function FAQ() {
@@ -44,7 +45,7 @@ export default function FAQ() {
       />
 
       {/* 2. FILTER & SEARCH CONTROLS */}
-      <section className="section" id="faq-content">
+      <AnimatedSection as="section" className="section" id="faq-content" direction="up" duration={0.65}>
         <div className="container">
           <div style={{ maxWidth: '800px', margin: '0 auto 40px auto' }}>
             {/* Search Input */}
@@ -102,7 +103,7 @@ export default function FAQ() {
             )}
           </div>
         </div>
-      </section>
+      </AnimatedSection>
 
       {/* 3. FINAL CTA */}
       <CTASection 

@@ -16,6 +16,7 @@ import {
 import Hero from '../components/Hero';
 import SectionHeading from '../components/SectionHeading';
 import CTASection from '../components/CTASection';
+import AnimatedSection from '../components/AnimatedSection';
 
 import SparklingWaterImage from '../../assets/sparkling-water-can.png'
 
@@ -41,7 +42,7 @@ export default function SparklingWater() {
       />
 
       {/* 2. PRODUCT CONCEPT & ATTRIBUTES */}
-      <section className="section" id="sparkling-concept">
+      <AnimatedSection as="section" className="section" id="sparkling-concept" direction="up" duration={0.65}>
         <div className="container">
           <div className="disclaimer-box" style={{ marginBottom: '32px' }}>
             <strong>Upcoming Launch Notice:</strong> Triumvirate Sparkling Water in 330ml sleek recyclable aluminium cans is currently undergoing final formulation validation and automated canning trial runs. Early territory dealership reservations and private label co-packing inquiries are open.
@@ -101,10 +102,10 @@ export default function SparklingWater() {
             </div>
           </div>
         </div>
-      </section>
+      </AnimatedSection>
 
       {/* 3. TECHNICAL SPECIFICATIONS TABLE */}
-      <section className="section section-alt" id="specifications">
+      <AnimatedSection as="section" className="section section-alt" id="specifications" direction="up" duration={0.65}>
         <div className="container container-narrow">
           <SectionHeading
             eyebrow="Technical Data"
@@ -145,7 +146,7 @@ export default function SparklingWater() {
             </tbody>
           </table>
         </div>
-      </section>
+      </AnimatedSection>
 
       {/* 4. FINAL CTA */}
       <CTASection

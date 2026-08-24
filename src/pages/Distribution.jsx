@@ -17,6 +17,7 @@ import {
 import Hero from '../components/Hero';
 import SectionHeading from '../components/SectionHeading';
 import CTASection from '../components/CTASection';
+import AnimatedSection from '../components/AnimatedSection';
 
 import WaterDistribution from '../../assets/water-distribution.jpg';
 
@@ -39,7 +40,7 @@ export default function Distribution() {
       />
 
       {/* 2. DISTRIBUTION ECOSYSTEM DIAGRAM */}
-      <section className="section" id="distribution-nodes">
+      <AnimatedSection as="section" className="section" id="distribution-nodes" direction="up" duration={0.65}>
         <div className="container">
           <SectionHeading
             eyebrow="Channel Hierarchy"
@@ -89,10 +90,10 @@ export default function Distribution() {
             </div>
           </div>
         </div>
-      </section>
+      </AnimatedSection>
 
       {/* 3. FOUR CORE RETAIL CHANNELS */}
-      <section className="section section-alt" id="retail-channels">
+      <AnimatedSection as="section" className="section section-alt" id="retail-channels" direction="up" duration={0.65}>
         <div className="container">
           <SectionHeading
             eyebrow="Target Verticals"
@@ -134,7 +135,7 @@ export default function Distribution() {
             </div>
           </div>
         </div>
-      </section>
+      </AnimatedSection>
 
       {/* 4. FINAL CTA */}
       <CTASection

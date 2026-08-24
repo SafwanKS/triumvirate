@@ -12,6 +12,7 @@ import Hero from '../components/Hero';
 import SectionHeading from '../components/SectionHeading';
 import ProductCard from '../components/ProductCard';
 import CTASection from '../components/CTASection';
+import AnimatedSection from '../components/AnimatedSection';
 import { PRODUCTS_CATALOG } from '../data/companyData';
 
 import Bottles from '../../assets/bottles.png'
@@ -44,7 +45,7 @@ export default function Products() {
       />
 
       {/* 2. PRODUCT CATALOG FILTER & GRID */}
-      <section className="section" id="catalog-section">
+      <AnimatedSection as="section" className="section" id="catalog-section" direction="up" duration={0.65}>
         <div className="container">
           <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', flexWrap: 'wrap', gap: '16px', marginBottom: '36px' }}>
             <div>
@@ -85,7 +86,7 @@ export default function Products() {
             <strong>Portfolio Classification Notice:</strong> Active portfolio lines (Packaged Drinking Water, Added Mineral Water, Soda, and 20L Jars) are currently in active production and commercial distribution. Upcoming products (Sparkling Water and Alkaline Water) are currently undergoing formulation, pilot testing, and bottle mould fabrication, and will be launched upon completion of statutory standards.
           </div>
         </div>
-      </section>
+      </AnimatedSection>
 
       {/* 3. FINAL CTA */}
       <CTASection

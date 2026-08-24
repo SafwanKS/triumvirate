@@ -11,6 +11,7 @@ import {
 import Hero from '../components/Hero';
 import SectionHeading from '../components/SectionHeading';
 import CTASection from '../components/CTASection';
+import AnimatedSection from '../components/AnimatedSection';
 
 import MineralWater from '../../assets/bottle-image.png'
 
@@ -35,7 +36,7 @@ export default function AddedMineralWater() {
       />
 
       {/* 2. PRODUCT STORY */}
-      <section className="section" id="mineral-concept">
+      <AnimatedSection as="section" className="section" id="mineral-concept" direction="up" duration={0.65}>
         <div className="container">
           <div className="grid-asymmetric-left">
             <div>
@@ -75,10 +76,10 @@ export default function AddedMineralWater() {
             </div>
           </div>
         </div>
-      </section>
+      </AnimatedSection>
 
       {/* 3. SPECIFICATIONS */}
-      <section className="section section-alt" id="specifications">
+      <AnimatedSection as="section" className="section section-alt" id="specifications" direction="up" duration={0.65}>
         <div className="container container-narrow">
           <SectionHeading
             eyebrow="Technical Data"
@@ -107,7 +108,7 @@ export default function AddedMineralWater() {
             </tbody>
           </table>
         </div>
-      </section>
+      </AnimatedSection>
 
       {/* 4. FINAL CTA */}
       <CTASection

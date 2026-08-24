@@ -16,6 +16,7 @@ import Hero from '../components/Hero';
 import SectionHeading from '../components/SectionHeading';
 import ContactForm from '../components/ContactForm';
 import CTASection from '../components/CTASection';
+import AnimatedSection from '../components/AnimatedSection';
 
 import DealershipImg from '../../assets/dealership.jpg'
 
@@ -38,7 +39,7 @@ export default function Dealership() {
       />
 
       {/* 2. DEALERSHIP BENEFITS */}
-      <section className="section" id="dealer-benefits">
+      <AnimatedSection as="section" className="section" id="dealer-benefits" direction="up" duration={0.65}>
         <div className="container">
           <SectionHeading
             eyebrow="Commercial Advantages"
@@ -73,10 +74,10 @@ export default function Dealership() {
             </div>
           </div>
         </div>
-      </section>
+      </AnimatedSection>
 
       {/* 3. DEALER APPLICATION FORM SECTION */}
-      <section className="section section-alt" id="dealer-form">
+      <AnimatedSection as="section" className="section section-alt" id="dealer-form" direction="up" duration={0.65}>
         <div className="container">
           <div className="grid-asymmetric-left">
             <div>
@@ -112,7 +113,7 @@ export default function Dealership() {
             </div>
           </div>
         </div>
-      </section>
+      </AnimatedSection>
 
       {/* 4. FINAL CTA */}
       <CTASection

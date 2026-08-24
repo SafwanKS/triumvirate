@@ -20,6 +20,7 @@ import {
 import Hero from '../components/Hero';
 import SectionHeading from '../components/SectionHeading';
 import CTASection from '../components/CTASection';
+import AnimatedSection from '../components/AnimatedSection';
 import { TURNKEY_SERVICES } from '../data/companyData';
 
 import PackingWater from '../../assets/water-bottle-packaging.jpg'
@@ -134,7 +135,7 @@ export default function Solutions() {
       />
 
       {/* 2. SOLUTIONS OVERVIEW EDITORIAL */}
-      <section className="section" id="solutions-overview">
+      <AnimatedSection as="section" className="section" id="solutions-overview" direction="up" duration={0.65}>
         <div className="container">
           <SectionHeading
             eyebrow="The 15 Turnkey Pillars"
@@ -172,10 +173,10 @@ export default function Solutions() {
             ))}
           </div>
         </div>
-      </section>
+      </AnimatedSection>
 
       {/* 3. DEDICATED TRACKS PREVIEW */}
-      <section className="section section-alt" id="sub-solutions">
+      <AnimatedSection as="section" className="section section-alt" id="sub-solutions" direction="up" duration={0.65}>
         <div className="container">
           <SectionHeading
             eyebrow="Deep-Dive Solution Tracks"
@@ -224,7 +225,7 @@ export default function Solutions() {
             </div>
           </div>
         </div>
-      </section>
+      </AnimatedSection>
 
       {/* 4. FINAL CTA */}
       <CTASection

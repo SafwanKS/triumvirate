@@ -15,6 +15,7 @@ import {
 import Hero from '../components/Hero';
 import SectionHeading from '../components/SectionHeading';
 import CTASection from '../components/CTASection';
+import AnimatedSection from '../components/AnimatedSection';
 
 import WaterBottle from '../../assets/bottle-without-sticker.jfif'
 
@@ -37,7 +38,7 @@ export default function ProductDevelopment() {
       />
 
       {/* 2. BOTTLE FORMATS & SKU PLANNING */}
-      <section className="section" id="bottle-formats">
+      <AnimatedSection as="section" className="section" id="bottle-formats" direction="up" duration={0.65}>
         <div className="container">
           <SectionHeading
             eyebrow="Format Matrix"
@@ -91,10 +92,10 @@ export default function ProductDevelopment() {
             </div>
           </div>
         </div>
-      </section>
+      </AnimatedSection>
 
       {/* 3. PACKAGING SUBSTRATES & LABEL TECHNOLOGIES */}
-      <section className="section section-alt" id="label-substrates">
+      <AnimatedSection as="section" className="section section-alt" id="label-substrates" direction="up" duration={0.65}>
         <div className="container">
           <div className="grid-asymmetric-left">
             <div>
@@ -138,10 +139,10 @@ export default function ProductDevelopment() {
             </div>
           </div>
         </div>
-      </section>
+      </AnimatedSection>
 
       {/* 4. PRODUCTION WORKFLOW */}
-      <section className="section section-dark" id="production-workflow">
+      <AnimatedSection as="section" className="section section-dark" id="production-workflow" direction="up" duration={0.65}>
         <div className="container">
           <SectionHeading
             eyebrow="Manufacturing Protocol"
@@ -182,7 +183,7 @@ export default function ProductDevelopment() {
             </div>
           </div>
         </div>
-      </section>
+      </AnimatedSection>
 
       {/* 5. FINAL CTA */}
       <CTASection

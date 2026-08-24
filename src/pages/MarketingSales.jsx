@@ -15,6 +15,7 @@ import {
 import Hero from '../components/Hero';
 import SectionHeading from '../components/SectionHeading';
 import CTASection from '../components/CTASection';
+import AnimatedSection from '../components/AnimatedSection';
 
 export default function MarketingSales() {
   return (
@@ -35,7 +36,7 @@ export default function MarketingSales() {
       />
 
       {/* 2. RETAIL GO-TO-MARKET FUNNEL */}
-      <section className="section" id="retail-funnel">
+      <AnimatedSection as="section" className="section" id="retail-funnel" direction="up" duration={0.65}>
         <div className="container">
           <SectionHeading
             eyebrow="Commercial Pipeline"
@@ -94,7 +95,7 @@ export default function MarketingSales() {
             </div>
           </div>
         </div>
-      </section>
+      </AnimatedSection>
 
       {/* 3. FINAL CTA */}
       <CTASection

@@ -1,4 +1,15 @@
 import React from 'react';
+import { motion } from 'motion/react';
+
+const containerVariants = {
+  hidden: {},
+  visible: { transition: { staggerChildren: 0.1 } },
+};
+
+const itemVariant = {
+  hidden: { opacity: 0, y: 24 },
+  visible: { opacity: 1, y: 0, transition: { duration: 0.55, ease: [0.22, 1, 0.36, 1] } },
+};
 
 export default function SectionHeading({ 
   eyebrow, 
@@ -10,16 +21,23 @@ export default function SectionHeading({
   id
 }) {
   return (
-    <div className={`section-header ${center ? 'text-center' : ''}`} id={id}>
+    <motion.div
+      className={`section-header ${center ? 'text-center' : ''}`}
+      id={id}
+      variants={containerVariants}
+      initial="hidden"
+      whileInView="visible"
+      viewport={{ once: true, amount: 0.2 }}
+    >
       {eyebrow && (
-        <span className={`eyebrow ${goldEyebrow ? 'gold' : ''}`}>
+        <motion.span className={`eyebrow ${goldEyebrow ? 'gold' : ''}`} variants={itemVariant}>
           {eyebrow}
-        </span>
+        </motion.span>
       )}
-      <h2>{title}</h2>
+      <motion.h2 variants={itemVariant}>{title}</motion.h2>
       {description && (
-        <p className="section-desc">{description}</p>
+        <motion.p className="section-desc" variants={itemVariant}>{description}</motion.p>
       )}
-    </div>
+    </motion.div>
   );
 }

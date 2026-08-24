@@ -1,6 +1,22 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
 import { ChevronRight, ArrowRight, ShieldCheck } from 'lucide-react';
+import { motion } from 'motion/react';
+
+const heroVariants = {
+  hidden: {},
+  visible: { transition: { staggerChildren: 0.16, delayChildren: 0.1 } },
+};
+
+const childVariant = {
+  hidden: { opacity: 0, y: 28 },
+  visible: { opacity: 1, y: 0, transition: { duration: 0.9, ease: [0.22, 1, 0.36, 1] } },
+};
+
+const imageVariant = {
+  hidden: { opacity: 0, scale: 0.96, x: 20 },
+  visible: { opacity: 1, scale: 1, x: 0, transition: { duration: 1.1, ease: [0.22, 1, 0.36, 1], delay: 0.35 } },
+};
 
 export default function Hero({
   eyebrow,
@@ -22,7 +38,13 @@ export default function Hero({
       <div className="water-bg-pattern" />
       <div className="container">
         {breadcrumbs && breadcrumbs.length > 0 && (
-          <nav className="breadcrumbs" aria-label="Breadcrumb">
+          <motion.nav
+            className="breadcrumbs"
+            aria-label="Breadcrumb"
+            initial={{ opacity: 0, y: -12 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.6, ease: 'easeOut' }}
+          >
             <Link to="/">Home</Link>
             {breadcrumbs.map((crumb, idx) => (
               <React.Fragment key={idx}>
@@ -34,12 +56,17 @@ export default function Hero({
                 )}
               </React.Fragment>
             ))}
-          </nav>
+          </motion.nav>
         )}
 
         <div className={image ? "page-hero-grid" : "hero-full"}>
-          <div>
-            <div className="hero-meta">
+          {/* Left / Main Content — staggered reveal */}
+          <motion.div
+            variants={heroVariants}
+            initial="hidden"
+            animate="visible"
+          >
+            <motion.div className="hero-meta" variants={childVariant}>
               {eyebrow && (
                 <span className={`eyebrow ${dark ? 'gold' : ''}`}>
                   {eyebrow}
@@ -51,18 +78,18 @@ export default function Hero({
                   <span>{badgeText}</span>
                 </span>
               )}
-            </div>
+            </motion.div>
 
-            <h1>{title}</h1>
+            <motion.h1 variants={childVariant}>{title}</motion.h1>
 
             {subtitle && (
-              <p className="lead" style={{ marginTop: '16px', maxWidth: '720px' }}>
+              <motion.p className="lead" style={{ marginTop: '16px', maxWidth: '720px' }} variants={childVariant}>
                 {subtitle}
-              </p>
+              </motion.p>
             )}
 
             {(primaryAction || secondaryAction) && (
-              <div className="hero-actions">
+              <motion.div className="hero-actions" variants={childVariant}>
                 {primaryAction && (
                   <Link
                     to={primaryAction.path}
@@ -80,19 +107,24 @@ export default function Hero({
                     <span>{secondaryAction.label}</span>
                   </Link>
                 )}
-              </div>
+              </motion.div>
             )}
-          </div>
+          </motion.div>
 
           {image && (
-            <div className="hero-visual-frame">
+            <motion.div
+              className="hero-visual-frame"
+              variants={imageVariant}
+              initial="hidden"
+              animate="visible"
+            >
               <img
                 src={image}
                 alt={imageAlt || title}
                 className={`hero-visual-img ${contain ? 'contain' : ''}`}
                 loading="eager"
               />
-            </div>
+            </motion.div>
           )}
         </div>
       </div>

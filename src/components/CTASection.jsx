@@ -2,6 +2,7 @@ import React from 'react';
 import { Link } from 'react-router-dom';
 import { ArrowRight, Phone, Mail, CheckCircle2 } from 'lucide-react';
 import { COMPANY_INFO } from '../data/companyData';
+import AnimatedSection, { StaggerContainer, AnimatedItem } from './AnimatedSection';
 
 export default function CTASection({
   title = "Ready to Launch Your Packaged Drinking Water Brand?",
@@ -14,9 +15,15 @@ export default function CTASection({
   id = "cta-section"
 }) {
   return (
-    <section className={`cta-banner ${variant === 'forest' ? 'cta-banner-forest' : ''}`} id={id}>
-      <div className="container cta-banner-inner">
-        <div>
+    <AnimatedSection
+      as="section"
+      direction="up"
+      duration={0.65}
+      className={`cta-banner ${variant === 'forest' ? 'cta-banner-forest' : ''}`}
+      id={id}
+    >
+      <StaggerContainer as="div" className="container cta-banner-inner" stagger={0.12} delay={0.1}>
+        <AnimatedItem as="div">
           <span className="eyebrow gold">Direct Business Incubation</span>
           <h2>{title}</h2>
           <p>{subtitle}</p>
@@ -31,9 +38,9 @@ export default function CTASection({
               <span>{COMPANY_INFO.contact.email}</span>
             </div>
           </div>
-        </div>
+        </AnimatedItem>
 
-        <div className="cta-banner-actions">
+        <AnimatedItem as="div" className="cta-banner-actions">
           <Link to={primaryBtnLink} className="btn btn-gold btn-lg">
             <span>{primaryBtnText}</span>
             <ArrowRight size={18} className="btn-icon" />
@@ -44,8 +51,8 @@ export default function CTASection({
           <div style={{ fontSize: '0.82rem', color: 'rgba(255, 255, 255, 0.7)', marginTop: '6px', textAlign: 'center' }}>
             Direct coordination from Arattupuzha, Thrissur, Kerala
           </div>
-        </div>
-      </div>
-    </section>
+        </AnimatedItem>
+      </StaggerContainer>
+    </AnimatedSection>
   );
 }

@@ -11,6 +11,7 @@ import {
 import Hero from '../components/Hero';
 import SectionHeading from '../components/SectionHeading';
 import CTASection from '../components/CTASection';
+import AnimatedSection from '../components/AnimatedSection';
 
 import SodaWaterImage from '../../assets/soda-bottle.png'
 
@@ -36,7 +37,7 @@ export default function Soda() {
       />
 
       {/* 2. PRODUCT CONCEPT */}
-      <section className="section" id="soda-concept">
+      <AnimatedSection as="section" className="section" id="soda-concept" direction="up" duration={0.65}>
         <div className="container">
           <div className="grid-asymmetric-left">
             <div>
@@ -76,10 +77,10 @@ export default function Soda() {
             </div>
           </div>
         </div>
-      </section>
+      </AnimatedSection>
 
       {/* 3. SPECIFICATIONS */}
-      <section className="section section-alt" id="specifications">
+      <AnimatedSection as="section" className="section section-alt" id="specifications" direction="up" duration={0.65}>
         <div className="container container-narrow">
           <SectionHeading
             eyebrow="Technical Data"
@@ -108,7 +109,7 @@ export default function Soda() {
             </tbody>
           </table>
         </div>
-      </section>
+      </AnimatedSection>
 
       {/* 4. FINAL CTA */}
       <CTASection

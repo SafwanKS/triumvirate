@@ -14,6 +14,7 @@ import Hero from '../components/Hero';
 import SectionHeading from '../components/SectionHeading';
 import ContactForm from '../components/ContactForm';
 import CTASection from '../components/CTASection';
+import AnimatedSection from '../components/AnimatedSection';
 
 import Distribution from '../../assets/water-distribution.jpg'
 
@@ -37,7 +38,7 @@ export default function Distributor() {
       />
 
       {/* 2. DISTRIBUTOR RESPONSIBILITIES */}
-      <section className="section" id="distributor-role">
+      <AnimatedSection as="section" className="section" id="distributor-role" direction="up" duration={0.65}>
         <div className="container">
           <SectionHeading
             eyebrow="Operational Scope"
@@ -69,10 +70,10 @@ export default function Distributor() {
             </div>
           </div>
         </div>
-      </section>
+      </AnimatedSection>
 
       {/* 3. APPLICATION SECTION */}
-      <section className="section section-alt" id="distributor-form">
+      <AnimatedSection as="section" className="section section-alt" id="distributor-form" direction="up" duration={0.65}>
         <div className="container">
           <div className="grid-asymmetric-left">
             <div>
@@ -104,7 +105,7 @@ export default function Distributor() {
             </div>
           </div>
         </div>
-      </section>
+      </AnimatedSection>
 
       {/* 4. FINAL CTA */}
       <CTASection

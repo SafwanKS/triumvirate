@@ -14,6 +14,7 @@ import Hero from '../components/Hero';
 import SectionHeading from '../components/SectionHeading';
 import FAQAccordion from '../components/FAQAccordion';
 import CTASection from '../components/CTASection';
+import AnimatedSection from '../components/AnimatedSection';
 
 import WaterPackage from '../../assets/packaged-water.jpeg'
 
@@ -52,7 +53,7 @@ export default function DrinkingWater() {
       />
 
       {/* 2. PRODUCT STORY & TECHNICAL PURITY */}
-      <section className="section" id="product-story">
+      <AnimatedSection as="section" className="section" id="product-story" direction="up" duration={0.65}>
         <div className="container">
           <div className="grid-asymmetric-left">
             <div>
@@ -92,10 +93,10 @@ export default function DrinkingWater() {
             </div>
           </div>
         </div>
-      </section>
+      </AnimatedSection>
 
       {/* 3. TECHNICAL SPECIFICATIONS TABLE */}
-      <section className="section section-alt" id="specifications">
+      <AnimatedSection as="section" className="section section-alt" id="specifications" direction="up" duration={0.65}>
         <div className="container container-narrow">
           <SectionHeading
             eyebrow="Technical Data"
@@ -132,10 +133,10 @@ export default function DrinkingWater() {
             </tbody>
           </table>
         </div>
-      </section>
+      </AnimatedSection>
 
       {/* 4. PRODUCT FAQ */}
-      <section className="section" id="product-faq">
+      <AnimatedSection as="section" className="section" id="product-faq" direction="up" duration={0.65}>
         <div className="container container-narrow">
           <SectionHeading
             eyebrow="Questions"
@@ -144,7 +145,7 @@ export default function DrinkingWater() {
           />
           <FAQAccordion items={drinkingWaterFaqs} />
         </div>
-      </section>
+      </AnimatedSection>
 
       {/* 5. FINAL CTA */}
       <CTASection

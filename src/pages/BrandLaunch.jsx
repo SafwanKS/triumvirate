@@ -18,6 +18,7 @@ import Hero from '../components/Hero';
 import SectionHeading from '../components/SectionHeading';
 import ProcessTimeline from '../components/ProcessTimeline';
 import CTASection from '../components/CTASection';
+import AnimatedSection from '../components/AnimatedSection';
 import { LAUNCH_JOURNEY_STEPS, COMPANY_INFO } from '../data/companyData';
 
 export default function BrandLaunch() {
@@ -39,7 +40,7 @@ export default function BrandLaunch() {
       />
 
       {/* 2. THE OPPORTUNITY & WHY PACKAGED WATER */}
-      <section className="section" id="the-opportunity">
+      <AnimatedSection as="section" className="section" id="the-opportunity" direction="up" duration={0.65}>
         <div className="container">
           <div className="grid-asymmetric-left">
             <div>
@@ -87,10 +88,10 @@ export default function BrandLaunch() {
             </div>
           </div>
         </div>
-      </section>
+      </AnimatedSection>
 
       {/* 3. WHO THIS IS FOR */}
-      <section className="section section-alt" id="who-this-is-for">
+      <AnimatedSection as="section" className="section section-alt" id="who-this-is-for" direction="up" duration={0.65}>
         <div className="container">
           <SectionHeading
             eyebrow="Target Audience"
@@ -148,10 +149,10 @@ export default function BrandLaunch() {
             </div>
           </div>
         </div>
-      </section>
+      </AnimatedSection>
 
       {/* 4. DIVISION OF RESPONSIBILITIES: WHAT WE HANDLE VS YOU */}
-      <section className="section" id="responsibilities">
+      <AnimatedSection as="section" className="section" id="responsibilities" direction="up" duration={0.65}>
         <div className="container">
           <SectionHeading
             eyebrow="Clear Division of Roles"
@@ -213,10 +214,10 @@ export default function BrandLaunch() {
             </div>
           </div>
         </div>
-      </section>
+      </AnimatedSection>
 
       {/* 5. PROCESS TIMELINE */}
-      <section className="section section-dark" id="launch-timeline">
+      <AnimatedSection as="section" className="section section-dark" id="launch-timeline" direction="up" duration={0.65}>
         <div className="container">
           <SectionHeading
             eyebrow="The Full 7-Stage Journey"
@@ -234,7 +235,7 @@ export default function BrandLaunch() {
             </Link>
           </div>
         </div>
-      </section>
+      </AnimatedSection>
 
       {/* 6. FINAL CTA */}
       <CTASection

@@ -17,6 +17,7 @@ import {
 import Hero from '../components/Hero';
 import SectionHeading from '../components/SectionHeading';
 import ContactForm from '../components/ContactForm';
+import AnimatedSection from '../components/AnimatedSection';
 import { COMPANY_INFO } from '../data/companyData';
 
 import ContactImg from '../../assets/contact-us.avif'
@@ -41,7 +42,7 @@ export default function Contact() {
       />
 
       {/* 2. CONTACT DETAILS & FORM */}
-      <section className="section" id="contact-grid">
+      <AnimatedSection as="section" className="section" id="contact-grid" direction="up" duration={0.65}>
         <div className="container">
           <div className="grid-asymmetric-left">
             {/* Office Credentials & Channels */}
@@ -152,10 +153,10 @@ export default function Contact() {
             </div>
           </div>
         </div>
-      </section>
+      </AnimatedSection>
 
       {/* 3. GOOGLE MAPS / REGIONAL REACH STRIP */}
-      <section className="section section-alt" id="regional-presence">
+      <AnimatedSection as="section" className="section section-alt" id="regional-presence" direction="up" duration={0.65}>
         <div className="container">
           <SectionHeading
             eyebrow="Distribution Reach"
@@ -187,7 +188,7 @@ export default function Contact() {
             </div>
           </div>
         </div>
-      </section>
+      </AnimatedSection>
     </div>
   );
 }

@@ -12,6 +12,7 @@ import {
 import Hero from '../components/Hero';
 import SectionHeading from '../components/SectionHeading';
 import CTASection from '../components/CTASection';
+import AnimatedSection from '../components/AnimatedSection';
 
 export default function WaterJars() {
   return (
@@ -33,7 +34,7 @@ export default function WaterJars() {
       />
 
       {/* 2. THE 20L BUSINESS MODEL */}
-      <section className="section" id="jar-business-model">
+      <AnimatedSection as="section" className="section" id="jar-business-model" direction="up" duration={0.65}>
         <div className="container">
           <div className="grid-asymmetric-left">
             <div>
@@ -73,10 +74,10 @@ export default function WaterJars() {
             </div>
           </div>
         </div>
-      </section>
+      </AnimatedSection>
 
       {/* 3. SPECIFICATIONS */}
-      <section className="section section-alt" id="specifications">
+      <AnimatedSection as="section" className="section section-alt" id="specifications" direction="up" duration={0.65}>
         <div className="container container-narrow">
           <SectionHeading 
             eyebrow="Technical Data"
@@ -109,7 +110,7 @@ export default function WaterJars() {
             </tbody>
           </table>
         </div>
-      </section>
+      </AnimatedSection>
 
       {/* 4. FINAL CTA */}
       <CTASection 

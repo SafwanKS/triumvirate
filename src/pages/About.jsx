@@ -18,6 +18,7 @@ import {
 import Hero from '../components/Hero';
 import SectionHeading from '../components/SectionHeading';
 import CTASection from '../components/CTASection';
+import AnimatedSection from '../components/AnimatedSection';
 import { COMPANY_INFO } from '../data/companyData';
 
 import PackingWater from '../../assets/water-bottle-packaging.jpg'
@@ -40,7 +41,7 @@ export default function About() {
       />
 
       {/* 2. WHO WE ARE & WHY WE EXIST */}
-      <section className="section" id="who-we-are">
+      <AnimatedSection as="section" className="section" id="who-we-are" direction="up" duration={0.65}>
         <div className="container">
           <div className="grid-asymmetric-left">
             <div>
@@ -81,10 +82,10 @@ export default function About() {
             </div>
           </div>
         </div>
-      </section>
+      </AnimatedSection>
 
       {/* 3. BUSINESS PHILOSOPHY & VALUES */}
-      <section className="section section-alt" id="philosophy-values">
+      <AnimatedSection as="section" className="section section-alt" id="philosophy-values" direction="up" duration={0.65}>
         <div className="container">
           <SectionHeading
             eyebrow="Guiding Principles"
@@ -119,10 +120,10 @@ export default function About() {
             </div>
           </div>
         </div>
-      </section>
+      </AnimatedSection>
 
       {/* 4. WHAT MAKES OUR MODEL DIFFERENT? */}
-      <section className="section section-dark" id="model-comparison">
+      <AnimatedSection as="section" className="section section-dark" id="model-comparison" direction="up" duration={0.65}>
         <div className="container">
           <SectionHeading
             eyebrow="Strategic Distinction"
@@ -157,10 +158,10 @@ export default function About() {
             </div>
           </div>
         </div>
-      </section>
+      </AnimatedSection>
 
       {/* 5. OUR ROLE IN THE WATER ECOSYSTEM */}
-      <section className="section" id="ecosystem-role">
+      <AnimatedSection as="section" className="section" id="ecosystem-role" direction="up" duration={0.65}>
         <div className="container">
           <div className="grid-asymmetric-right">
             <div className="hero-visual-frame">
@@ -191,10 +192,10 @@ export default function About() {
             </div>
           </div>
         </div>
-      </section>
+      </AnimatedSection>
 
       {/* 6. SUSTAINABILITY & RESPONSIBLE GROWTH */}
-      <section className="section section-alt" id="sustainability">
+      <AnimatedSection as="section" className="section section-alt" id="sustainability" direction="up" duration={0.65}>
         <div className="container">
           <SectionHeading
             eyebrow="Environmental Responsibility"
@@ -226,7 +227,7 @@ export default function About() {
             </div>
           </div>
         </div>
-      </section>
+      </AnimatedSection>
 
       {/* 7. FINAL CTA */}
       <CTASection
