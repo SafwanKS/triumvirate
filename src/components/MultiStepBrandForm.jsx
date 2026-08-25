@@ -1,9 +1,9 @@
 import React, { useState } from 'react';
-import { 
-  ArrowRight, 
-  ArrowLeft, 
-  CheckCircle2, 
-  ShieldCheck, 
+import {
+  ArrowRight,
+  ArrowLeft,
+  CheckCircle2,
+  ShieldCheck,
   Send,
   Droplet,
   Layers,
@@ -24,27 +24,27 @@ export default function MultiStepBrandForm() {
     phone: '',
     email: '',
     currentOccupation: 'Business Owner',
-    
+
     // Step 2: Location
     targetState: 'Kerala',
     targetDistrict: '',
     territoryType: 'District-wide distribution',
-    
+
     // Step 3: Business Model & Readiness
     businessReadiness: 'Actively planning within 3 months',
     investmentTier: '₹5 Lakhs – ₹15 Lakhs (Turnkey Brand Launch)',
     timeline: 'Within 60 - 90 days',
-    
+
     // Step 4: Product Selection
     products: ['Packaged Drinking Water (500ml & 1L)'],
-    
+
     // Step 5: Brand Services Needed
     brandServices: ['Complete Brand Naming & Logo Design', 'Label & Packaging Engineering'],
-    
+
     // Step 6: Distribution Setup
     distributionStrategy: 'Appoint local grocery & retail dealers',
     targetChannels: ['General Kirana / Retail Stores', 'Restaurants / HoReCa'],
-    
+
     // Step 7: Notes & Review
     additionalNotes: ''
   });
@@ -143,8 +143,8 @@ export default function MultiStepBrandForm() {
           <button onClick={() => { setSubmitted(false); setCurrentStep(1); }} className="btn btn-outline">
             Submit Another Project
           </button>
-          <a href={`tel:${COMPANY_INFO.contact.primaryPhone.replace(/\s+/g, '')}`} className="btn btn-primary">
-            Call Office: {COMPANY_INFO.contact.primaryPhone}
+          <a href={`tel:${COMPANY_INFO.contact.secondaryPhone.replace(/\s+/g, '')}`} className="btn btn-primary">
+            Call Office: {COMPANY_INFO.contact.secondaryPhone}
           </a>
         </div>
       </div>
@@ -189,26 +189,26 @@ export default function MultiStepBrandForm() {
               <div className="form-grid-2">
                 <div className="form-group">
                   <label className="form-label">Full Name <span className="required">*</span></label>
-                  <input 
-                    type="text" 
-                    name="fullName" 
-                    value={formData.fullName} 
-                    onChange={handleInputChange} 
-                    placeholder="e.g. Ramesh Varma" 
-                    className="form-control" 
-                    required 
+                  <input
+                    type="text"
+                    name="fullName"
+                    value={formData.fullName}
+                    onChange={handleInputChange}
+                    placeholder="e.g. Ramesh Varma"
+                    className="form-control"
+                    required
                   />
                 </div>
                 <div className="form-group">
                   <label className="form-label">Phone / WhatsApp Number <span className="required">*</span></label>
-                  <input 
-                    type="tel" 
-                    name="phone" 
-                    value={formData.phone} 
-                    onChange={handleInputChange} 
-                    placeholder="+91 98464 00000" 
-                    className="form-control" 
-                    required 
+                  <input
+                    type="tel"
+                    name="phone"
+                    value={formData.phone}
+                    onChange={handleInputChange}
+                    placeholder="+91 98464 00000"
+                    className="form-control"
+                    required
                   />
                 </div>
               </div>
@@ -216,22 +216,22 @@ export default function MultiStepBrandForm() {
               <div className="form-grid-2">
                 <div className="form-group">
                   <label className="form-label">Email Address <span className="required">*</span></label>
-                  <input 
-                    type="email" 
-                    name="email" 
-                    value={formData.email} 
-                    onChange={handleInputChange} 
-                    placeholder="ramesh@example.com" 
-                    className="form-control" 
-                    required 
+                  <input
+                    type="email"
+                    name="email"
+                    value={formData.email}
+                    onChange={handleInputChange}
+                    placeholder="ramesh@example.com"
+                    className="form-control"
+                    required
                   />
                 </div>
                 <div className="form-group">
                   <label className="form-label">Current Background</label>
-                  <select 
-                    name="currentOccupation" 
-                    value={formData.currentOccupation} 
-                    onChange={handleInputChange} 
+                  <select
+                    name="currentOccupation"
+                    value={formData.currentOccupation}
+                    onChange={handleInputChange}
                     className="form-control"
                   >
                     <option value="Business Owner / Entrepreneur">Business Owner / Entrepreneur</option>
@@ -257,25 +257,25 @@ export default function MultiStepBrandForm() {
               <div className="form-grid-2">
                 <div className="form-group">
                   <label className="form-label">Primary State</label>
-                  <input 
-                    type="text" 
-                    name="targetState" 
-                    value={formData.targetState} 
-                    onChange={handleInputChange} 
-                    placeholder="e.g. Kerala / Tamil Nadu / Karnataka" 
-                    className="form-control" 
+                  <input
+                    type="text"
+                    name="targetState"
+                    value={formData.targetState}
+                    onChange={handleInputChange}
+                    placeholder="e.g. Kerala / Tamil Nadu / Karnataka"
+                    className="form-control"
                   />
                 </div>
                 <div className="form-group">
                   <label className="form-label">Target District / City <span className="required">*</span></label>
-                  <input 
-                    type="text" 
-                    name="targetDistrict" 
-                    value={formData.targetDistrict} 
-                    onChange={handleInputChange} 
-                    placeholder="e.g. Thrissur, Ernakulam, Kozhikode, Palakkad" 
-                    className="form-control" 
-                    required 
+                  <input
+                    type="text"
+                    name="targetDistrict"
+                    value={formData.targetDistrict}
+                    onChange={handleInputChange}
+                    placeholder="e.g. Thrissur, Ernakulam, Kozhikode, Palakkad"
+                    className="form-control"
+                    required
                   />
                 </div>
               </div>
@@ -289,8 +289,8 @@ export default function MultiStepBrandForm() {
                     { id: 'Multi-District / Regional Hub', desc: 'Regional supply across 3-4 adjoining districts' },
                     { id: 'Statewide FMCG Footprint', desc: 'High-scale institutional and statewide retail distribution' }
                   ].map((item) => (
-                    <div 
-                      key={item.id} 
+                    <div
+                      key={item.id}
                       className={`wizard-option-card ${formData.territoryType === item.id ? 'selected' : ''}`}
                       onClick={() => setFormData(p => ({ ...p, territoryType: item.id }))}
                     >
@@ -320,8 +320,8 @@ export default function MultiStepBrandForm() {
                     { id: '3 - 6 Months', desc: 'Strategic planning, funding allocation and route setup phase' },
                     { id: 'Exploratory Feasibility Study', desc: 'Evaluating market potential prior to capital commitment' }
                   ].map((item) => (
-                    <div 
-                      key={item.id} 
+                    <div
+                      key={item.id}
                       className={`wizard-option-card ${formData.timeline === item.id ? 'selected' : ''}`}
                       onClick={() => setFormData(p => ({ ...p, timeline: item.id }))}
                     >
@@ -334,10 +334,10 @@ export default function MultiStepBrandForm() {
 
               <div className="form-group" style={{ marginTop: '20px' }}>
                 <label className="form-label">Illustrative Project Budget / Working Capital Allocation</label>
-                <select 
-                  name="investmentTier" 
-                  value={formData.investmentTier} 
-                  onChange={handleInputChange} 
+                <select
+                  name="investmentTier"
+                  value={formData.investmentTier}
+                  onChange={handleInputChange}
                   className="form-control"
                 >
                   <option value="₹3 Lakhs – ₹7 Lakhs (Entry Pilot Batch)">₹3 Lakhs – ₹7 Lakhs (Entry Pilot Batch)</option>
@@ -370,8 +370,8 @@ export default function MultiStepBrandForm() {
                 ].map((item) => {
                   const selected = formData.products.includes(item.name);
                   return (
-                    <div 
-                      key={item.name} 
+                    <div
+                      key={item.name}
                       className={`wizard-option-card ${selected ? 'selected' : ''}`}
                       onClick={() => handleToggleProduct(item.name)}
                     >
@@ -405,8 +405,8 @@ export default function MultiStepBrandForm() {
                 ].map((item) => {
                   const selected = formData.brandServices.includes(item.name);
                   return (
-                    <div 
-                      key={item.name} 
+                    <div
+                      key={item.name}
                       className={`wizard-option-card ${selected ? 'selected' : ''}`}
                       onClick={() => handleToggleService(item.name)}
                     >
@@ -440,8 +440,8 @@ export default function MultiStepBrandForm() {
                 ].map((item) => {
                   const selected = formData.targetChannels.includes(item.name);
                   return (
-                    <div 
-                      key={item.name} 
+                    <div
+                      key={item.name}
                       className={`wizard-option-card ${selected ? 'selected' : ''}`}
                       onClick={() => handleToggleChannel(item.name)}
                     >
@@ -500,10 +500,10 @@ export default function MultiStepBrandForm() {
 
               <div className="form-group">
                 <label className="form-label">Additional Project Details / Specific Questions</label>
-                <textarea 
-                  name="additionalNotes" 
-                  value={formData.additionalNotes} 
-                  onChange={handleInputChange} 
+                <textarea
+                  name="additionalNotes"
+                  value={formData.additionalNotes}
+                  onChange={handleInputChange}
                   placeholder="Mention any existing brand ideas, specific plant locations, or target launch requirements..."
                   className="form-control"
                 />
@@ -519,9 +519,9 @@ export default function MultiStepBrandForm() {
         {/* Wizard Footer Controls */}
         <div className="wizard-footer">
           {currentStep > 1 ? (
-            <button 
-              type="button" 
-              onClick={prevStep} 
+            <button
+              type="button"
+              onClick={prevStep}
               className="btn btn-outline"
             >
               <ArrowLeft size={16} />
@@ -530,17 +530,17 @@ export default function MultiStepBrandForm() {
           ) : <div />}
 
           {currentStep < totalSteps ? (
-            <button 
-              type="button" 
-              onClick={nextStep} 
+            <button
+              type="button"
+              onClick={nextStep}
               className="btn btn-primary"
             >
               <span>Continue to Step {currentStep + 1}</span>
               <ArrowRight size={16} className="btn-icon" />
             </button>
           ) : (
-            <button 
-              type="submit" 
+            <button
+              type="submit"
               className="btn btn-gold"
               disabled={loading}
             >

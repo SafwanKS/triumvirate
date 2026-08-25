@@ -31,7 +31,7 @@ export default function CTASection({
           <div className="cta-contact-strip">
             <div className="cta-contact-item">
               <Phone size={16} />
-              <span>{COMPANY_INFO.contact.primaryPhone}</span>
+              <span>{COMPANY_INFO.contact.secondaryPhone}</span>
             </div>
             <div className="cta-contact-item">
               <Mail size={16} />

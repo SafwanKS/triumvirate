@@ -97,9 +97,9 @@ export default function Footer() {
             <div className="footer-contact-item">
               <Phone size={16} />
               <div>
-                <a href={`tel:${COMPANY_INFO.contact.primaryPhone.replace(/\s+/g, '')}`} style={{ display: 'block' }}>
+                {/* <a href={`tel:${COMPANY_INFO.contact.primaryPhone.replace(/\s+/g, '')}`} style={{ display: 'block' }}>
                   {COMPANY_INFO.contact.primaryPhone}
-                </a>
+                </a> */}
                 <a href={`tel:${COMPANY_INFO.contact.secondaryPhone.replace(/\s+/g, '')}`} style={{ display: 'block', marginTop: '2px' }}>
                   {COMPANY_INFO.contact.secondaryPhone}
                 </a>

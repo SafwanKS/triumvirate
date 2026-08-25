@@ -24,7 +24,7 @@ export const COMPANY_INFO = {
     phones: ["+91 98464 42012", "+91 99475 31100"],
     primaryPhone: "+91 98464 42012",
     secondaryPhone: "+91 99475 31100",
-    email: "info@triumviratellp.com",
+    email: "business@triumviratellp.com",
     website: "www.triumviratellp.com"
   },
   positioning: "Triumvirate is an end-to-end business-launch and brand-development partner that coordinates every critical milestone—from concept, brand identity, and packaging to production coordination, regulatory pathways, marketing, dealership building, and distribution.",
