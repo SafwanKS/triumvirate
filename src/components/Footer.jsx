@@ -124,6 +124,8 @@ export default function Footer() {
           <div className="footer-bottom-links">
             <Link to="/about">About Us</Link>
             <span>•</span>
+            <Link to="/manufacturer">Manufacturer</Link>
+            <span>•</span>
             <Link to="/faq">Compliance & FAQ</Link>
             <span>•</span>
             <Link to="/contact">Contact Support</Link>

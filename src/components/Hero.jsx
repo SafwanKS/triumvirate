@@ -26,6 +26,7 @@ export default function Hero({
   secondaryAction,
   breadcrumbs = [],
   image,
+  sideContent,
   imageAlt,
   contain,
   dark = true,
@@ -59,7 +60,7 @@ export default function Hero({
           </motion.nav>
         )}
 
-        <div className={image ? "page-hero-grid" : "hero-full"}>
+        <div className={image || sideContent ? "page-hero-grid" : "hero-full"}>
           {/* Left / Main Content — staggered reveal */}
           <motion.div
             variants={heroVariants}
@@ -111,7 +112,9 @@ export default function Hero({
             )}
           </motion.div>
 
-          {image && (
+          {sideContent ? (
+            <div>{sideContent}</div>
+          ) : image ? (
             <motion.div
               className="hero-visual-frame"
               variants={imageVariant}
@@ -125,7 +128,7 @@ export default function Hero({
                 loading="eager"
               />
             </motion.div>
-          )}
+          ) : null}
         </div>
       </div>
     </section>

@@ -9,6 +9,7 @@ import ScrollToTop from './components/ScrollToTop';
 // Lazy Loaded Pages
 const Home = lazy(() => import('./pages/Home'));
 const About = lazy(() => import('./pages/About'));
+const Manufacturer = lazy(() => import('./pages/Manufacturer'));
 const Solutions = lazy(() => import('./pages/Solutions'));
 const BrandLaunch = lazy(() => import('./pages/BrandLaunch'));
 const BrandDevelopment = lazy(() => import('./pages/BrandDevelopment'));
@@ -41,6 +42,7 @@ export default function App() {
             <Routes>
               <Route path="/" element={<Home />} />
               <Route path="/about" element={<About />} />
+              <Route path="/manufacturer" element={<Manufacturer />} />
 
               {/* Solutions Tracks */}
               <Route path="/solutions" element={<Solutions />} />
