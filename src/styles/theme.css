@@ -2653,6 +2653,8 @@ textarea.form-control {
 
   .btn {
     width: 100%;
+    white-space: normal;
+    line-height: 1.25;
   }
 
   .hero-actions {
@@ -2662,6 +2664,27 @@ textarea.form-control {
 
   .hero-actions .btn {
     width: 100%;
+  }
+
+  .innovation-header-row {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+  }
+
+  .innovation-header-row > div {
+    width: 100%;
+    min-width: 0;
+  }
+
+  .innovation-media-badge-bottom {
+    align-items: flex-start;
+    justify-content: flex-start;
+  }
+
+  .can-pill-tag {
+    max-width: 100%;
+    white-space: normal;
   }
 }
 
