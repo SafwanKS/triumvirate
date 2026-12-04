@@ -2611,6 +2611,24 @@ textarea.form-control {
     grid-template-columns: 1fr;
   }
 
+  .footer-legal-inner {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .footer-bottom-links {
+    flex-wrap: wrap;
+    gap: 10px 16px;
+  }
+
+  .footer-bottom-links span {
+    display: none;
+  }
+
+  .footer-bottom-links a {
+    white-space: nowrap;
+  }
+
   .timeline-track::before {
     left: 20px;
   }
